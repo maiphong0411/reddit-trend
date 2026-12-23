@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:18:17Z",
+  "generated_at": "2026-12-23T04:06:39Z",
   "reddit": {
     "subreddits": [],
     "failed_subreddits": [
@@ -18,138 +18,138 @@
   "github": {
     "queries": [
       {
-        "q": "topic:llm created:>2026-11-22",
+        "q": "topic:llm created:>2026-11-23",
         "returned": 100,
         "new": 100
       },
       {
-        "q": "topic:ai-agents created:>2026-11-22",
+        "q": "topic:ai-agents created:>2026-11-23",
         "returned": 100,
         "new": 79
       },
       {
-        "q": "topic:rag created:>2026-11-22 stars:>3",
+        "q": "topic:rag created:>2026-11-23 stars:>3",
         "returned": 100,
-        "new": 93
+        "new": 92
       },
       {
-        "q": "topic:mcp created:>2026-11-22",
+        "q": "topic:mcp created:>2026-11-23",
         "returned": 100,
-        "new": 45
+        "new": 47
       },
       {
-        "q": "topic:machine-learning language:python created:>2026-11-22 stars:>10",
-        "returned": 25,
+        "q": "topic:machine-learning language:python created:>2026-11-23 stars:>10",
+        "returned": 24,
         "new": 22
       }
     ],
     "failed_queries": [],
-    "total_repos_scanned": 339,
+    "total_repos_scanned": 340,
     "trend_window_days": 30,
     "top_starred": [
       {
         "name": "morluto/rea",
         "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "url": "https://github.com/morluto/rea",
-        "stars": 507798,
+        "stars": 508054,
         "language": "TypeScript"
       },
       {
         "name": "affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
         "url": "https://github.com/affaan-m/ECC",
-        "stars": 326773,
+        "stars": 326975,
         "language": "JavaScript"
       },
       {
         "name": "deepseek-ai/deepseek-harness",
         "description": "DeepSeek Harness: Everything is a Plugin.",
         "url": "https://github.com/deepseek-ai/deepseek-harness",
-        "stars": 298808,
+        "stars": 298916,
         "language": "TypeScript"
       },
       {
         "name": "NousResearch/hermes-agent",
         "description": "The agent that grows with you",
         "url": "https://github.com/NousResearch/hermes-agent",
-        "stars": 275473,
+        "stars": 275548,
         "language": "Python"
       },
       {
         "name": "firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "url": "https://github.com/firecrawl/firecrawl",
-        "stars": 223081,
+        "stars": 223173,
         "language": "TypeScript"
       },
       {
         "name": "DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
         "url": "https://github.com/DietrichGebert/ponytail",
-        "stars": 218284,
+        "stars": 218416,
         "language": "JavaScript"
       },
       {
         "name": "n8n-io/n8n",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
         "url": "https://github.com/n8n-io/n8n",
-        "stars": 214989,
+        "stars": 215010,
         "language": "TypeScript"
       },
       {
         "name": "stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "url": "https://github.com/stablyai/orca",
-        "stars": 204697,
+        "stars": 205529,
         "language": "TypeScript"
       },
       {
         "name": "ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
         "url": "https://github.com/ollama/ollama",
-        "stars": 191082,
+        "stars": 191103,
         "language": "Go"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
-        "stars": 188679,
+        "stars": 188682,
         "language": "Python"
       },
       {
         "name": "f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source \u2014 self-host for your organization with complete privacy.",
         "url": "https://github.com/f/prompts.chat",
-        "stars": 180573,
+        "stars": 180595,
         "language": "MDX"
       },
       {
         "name": "huggingface/transformers",
         "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
         "url": "https://github.com/huggingface/transformers",
-        "stars": 170159,
+        "stars": 170173,
         "language": "Python"
       },
       {
         "name": "Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, e",
         "url": "https://github.com/Graphify-Labs/graphify",
-        "stars": 163964,
+        "stars": 164084,
         "language": "Python"
       },
       {
         "name": "langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb",
         "url": "https://github.com/langgenius/dify",
-        "stars": 163553,
+        "stars": 163564,
         "language": "Python"
       },
       {
         "name": "farion1231/cc-switch",
         "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
         "url": "https://github.com/farion1231/cc-switch",
-        "stars": 163230,
+        "stars": 163305,
         "language": "Rust"
       }
     ]
@@ -158,44 +158,44 @@
     {
       "name": "MCP",
       "category": "agent",
-      "count": 143,
+      "count": 142,
       "reddit_count": 0,
-      "github_count": 143,
+      "github_count": 142,
       "posts": [],
       "repos": [
         {
           "name": "walidboulanouar/freefall",
           "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "url": "https://github.com/walidboulanouar/freefall",
-          "stars": 40077,
+          "stars": 40432,
           "language": "Python"
         },
         {
           "name": "wrong-nebula/sculta",
           "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
           "url": "https://github.com/wrong-nebula/sculta",
-          "stars": 36017,
+          "stars": 36225,
           "language": "Rust"
         },
         {
           "name": "gary23w/f-ck_data_brokers",
           "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
           "url": "https://github.com/gary23w/f-ck_data_brokers",
-          "stars": 11362,
+          "stars": 11411,
           "language": "Python"
         },
         {
           "name": "nexu-io/opengame",
           "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat",
           "url": "https://github.com/nexu-io/opengame",
-          "stars": 7467,
+          "stars": 7487,
           "language": "TypeScript"
         },
         {
           "name": "lymvista/DeskDive",
           "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
           "url": "https://github.com/lymvista/DeskDive",
-          "stars": 5373,
+          "stars": 5520,
           "language": "Rust"
         }
       ]
@@ -203,44 +203,44 @@
     {
       "name": "Claude",
       "category": "llm",
-      "count": 119,
+      "count": 115,
       "reddit_count": 0,
-      "github_count": 119,
+      "github_count": 115,
       "posts": [],
       "repos": [
         {
           "name": "walidboulanouar/freefall",
           "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "url": "https://github.com/walidboulanouar/freefall",
-          "stars": 40077,
+          "stars": 40432,
           "language": "Python"
         },
         {
           "name": "nexu-io/opengame",
           "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat",
           "url": "https://github.com/nexu-io/opengame",
-          "stars": 7467,
+          "stars": 7487,
           "language": "TypeScript"
         },
         {
           "name": "erkamyaman/sleepytoken",
           "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
           "url": "https://github.com/erkamyaman/sleepytoken",
-          "stars": 2523,
+          "stars": 2542,
           "language": "Rust"
         },
         {
           "name": "nexu-io/opentv",
           "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
           "url": "https://github.com/nexu-io/opentv",
-          "stars": 2198,
+          "stars": 2233,
           "language": "TypeScript"
         },
         {
           "name": "NVlabs/nanolize",
           "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
           "url": "https://github.com/NVlabs/nanolize",
-          "stars": 1785,
+          "stars": 1831,
           "language": "Python"
         }
       ]
@@ -257,35 +257,35 @@
           "name": "gogoymh/ontology-anything",
           "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance \u2014 stateless Rust CLI, HTTP & gRPC engine.",
           "url": "https://github.com/gogoymh/ontology-anything",
-          "stars": 1789,
+          "stars": 1805,
           "language": "Rust"
         },
         {
           "name": "mirabase/mirabase",
           "description": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files, searchable knowledge ",
           "url": "https://github.com/mirabase/mirabase",
-          "stars": 1218,
+          "stars": 1235,
           "language": "TypeScript"
         },
         {
           "name": "StanislavV01/pdfctx",
           "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
           "url": "https://github.com/StanislavV01/pdfctx",
-          "stars": 1105,
+          "stars": 1109,
           "language": "Python"
         },
         {
           "name": "clipy-recorder/video-to-markdown",
           "description": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
           "url": "https://github.com/clipy-recorder/video-to-markdown",
-          "stars": 771,
+          "stars": 774,
           "language": "Shell"
         },
         {
           "name": "corpdock-ai/corpdock",
           "description": "CorpDock (\u4f01\u575e) \u2014 \u9762\u5411\u4e2d\u5c0f\u4f01\u4e1a\u7684\u8f7b\u91cf\u5f00\u6e90\u4f01\u4e1a\u7ea7 AI Agent \u5de5\u4f5c\u53f0\uff5c2C4G \u5355\u673a Docker 3\u5206\u949f\u90e8\u7f72 \u00b7 \u98de\u4e66/\u9489\u9489/\u4f01\u5fae\u4e09\u7aef\u878d\u5408 \u00b7 \u591a\u6a21\u578b/Ollama \u00b7 79% KV\u7f13\u5b58 \u00b7 10\u63a5\u53e3\u53ef\u63d2\u62d4 \u00b7 \u901a\u7528HITL\u5ba1\u6279 | Self-Hosted Enterprise AI Agent",
           "url": "https://github.com/corpdock-ai/corpdock",
-          "stars": 475,
+          "stars": 565,
           "language": "Go"
         }
       ]
@@ -293,44 +293,44 @@
     {
       "name": "Codex",
       "category": "tool",
-      "count": 79,
+      "count": 76,
       "reddit_count": 0,
-      "github_count": 79,
+      "github_count": 76,
       "posts": [],
       "repos": [
         {
           "name": "nexu-io/opengame",
           "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat",
           "url": "https://github.com/nexu-io/opengame",
-          "stars": 7467,
+          "stars": 7487,
           "language": "TypeScript"
         },
         {
           "name": "lymvista/DeskDive",
           "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
           "url": "https://github.com/lymvista/DeskDive",
-          "stars": 5373,
+          "stars": 5520,
           "language": "Rust"
         },
         {
           "name": "erkamyaman/sleepytoken",
           "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
           "url": "https://github.com/erkamyaman/sleepytoken",
-          "stars": 2523,
+          "stars": 2542,
           "language": "Rust"
         },
         {
           "name": "nexu-io/opentv",
           "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
           "url": "https://github.com/nexu-io/opentv",
-          "stars": 2198,
+          "stars": 2233,
           "language": "TypeScript"
         },
         {
           "name": "NVlabs/nanolize",
           "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
           "url": "https://github.com/NVlabs/nanolize",
-          "stars": 1785,
+          "stars": 1831,
           "language": "Python"
         }
       ]
@@ -338,37 +338,37 @@
     {
       "name": "Python",
       "category": "language",
-      "count": 63,
+      "count": 69,
       "reddit_count": 0,
-      "github_count": 63,
+      "github_count": 69,
       "posts": [],
       "repos": [
         {
           "name": "gary23w/f-ck_data_brokers",
           "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
           "url": "https://github.com/gary23w/f-ck_data_brokers",
-          "stars": 11362,
+          "stars": 11411,
           "language": "Python"
         },
         {
           "name": "51bodila/all-uncensored-ai",
           "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
           "url": "https://github.com/51bodila/all-uncensored-ai",
-          "stars": 8416,
+          "stars": 8427,
           "language": "Python"
         },
         {
           "name": "codeWithNitish01/OpenUltron",
           "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Sta",
           "url": "https://github.com/codeWithNitish01/OpenUltron",
-          "stars": 3066,
+          "stars": 3150,
           "language": "Python"
         },
         {
           "name": "future-agi/omega",
           "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
           "url": "https://github.com/future-agi/omega",
-          "stars": 2822,
+          "stars": 2844,
           "language": "TypeScript"
         },
         {
@@ -383,44 +383,44 @@
     {
       "name": "Gemini",
       "category": "llm",
-      "count": 45,
+      "count": 44,
       "reddit_count": 0,
-      "github_count": 45,
+      "github_count": 44,
       "posts": [],
       "repos": [
         {
           "name": "walidboulanouar/freefall",
           "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "url": "https://github.com/walidboulanouar/freefall",
-          "stars": 40077,
+          "stars": 40432,
           "language": "Python"
         },
         {
           "name": "lymvista/DeskDive",
           "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
           "url": "https://github.com/lymvista/DeskDive",
-          "stars": 5373,
+          "stars": 5520,
           "language": "Rust"
         },
         {
           "name": "erkamyaman/sleepytoken",
           "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
           "url": "https://github.com/erkamyaman/sleepytoken",
-          "stars": 2523,
+          "stars": 2542,
           "language": "Rust"
         },
         {
           "name": "yushu-ing/MacOverseas",
           "description": "\u3010Mac\u89e3\u9501\u52a9\u624b / MacOverseas\u3011\u5f00\u6e90\u539f\u751f macOS \u8de8\u533a\u89e3\u9501\u4e0e Siri \u5927\u6a21\u578b\u4f34\u4fa3\uff1a\u514d\u5173 SIP \u89e3\u9501 Siri \u63a5 Claude\u00b7DeepSeek\u00b7GPT\u00b7Gemini / Apple News / \u56fd\u9645\u5730\u56fe / \u79c1\u5bc6\u4ee3\u7406\uff0c\u53ca\u56fd\u884c Apple \u667a\u80fd\u3002Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Map",
           "url": "https://github.com/yushu-ing/MacOverseas",
-          "stars": 1362,
+          "stars": 1378,
           "language": "Swift"
         },
         {
           "name": "web-casa/divemakeup",
           "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
           "url": "https://github.com/web-casa/divemakeup",
-          "stars": 1335,
+          "stars": 1352,
           "language": "Go"
         }
       ]
@@ -428,30 +428,30 @@
     {
       "name": "OpenAI",
       "category": "llm",
-      "count": 36,
+      "count": 35,
       "reddit_count": 0,
-      "github_count": 36,
+      "github_count": 35,
       "posts": [],
       "repos": [
         {
           "name": "walidboulanouar/freefall",
           "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "url": "https://github.com/walidboulanouar/freefall",
-          "stars": 40077,
+          "stars": 40432,
           "language": "Python"
         },
         {
           "name": "lymvista/DeskDive",
           "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
           "url": "https://github.com/lymvista/DeskDive",
-          "stars": 5373,
+          "stars": 5520,
           "language": "Rust"
         },
         {
           "name": "web-casa/divemakeup",
           "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
           "url": "https://github.com/web-casa/divemakeup",
-          "stars": 1335,
+          "stars": 1352,
           "language": "Go"
         },
         {
@@ -465,7 +465,7 @@
           "name": "sherwinvishesh/Intelligent-Model-Router",
           "description": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
           "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
-          "stars": 1110,
+          "stars": 1108,
           "language": "Python"
         }
       ]
@@ -473,44 +473,44 @@
     {
       "name": "Claude Code",
       "category": "agent",
-      "count": 35,
+      "count": 34,
       "reddit_count": 0,
-      "github_count": 35,
+      "github_count": 34,
       "posts": [],
       "repos": [
         {
           "name": "nexu-io/opengame",
           "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat",
           "url": "https://github.com/nexu-io/opengame",
-          "stars": 7467,
+          "stars": 7487,
           "language": "TypeScript"
         },
         {
           "name": "nexu-io/opentv",
           "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
           "url": "https://github.com/nexu-io/opentv",
-          "stars": 2198,
+          "stars": 2233,
           "language": "TypeScript"
         },
         {
           "name": "mirabase/mirabase",
           "description": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files, searchable knowledge ",
           "url": "https://github.com/mirabase/mirabase",
-          "stars": 1218,
+          "stars": 1235,
           "language": "TypeScript"
         },
         {
           "name": "JJordan0C/owlr-ai",
           "description": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
           "url": "https://github.com/JJordan0C/owlr-ai",
-          "stars": 1200,
+          "stars": 1205,
           "language": "Rust"
         },
         {
           "name": "hejingzhouai/geminidock",
           "description": "GeminiDock\uff1a\u628a macOS \u672c\u673a Gemini.app\uff08\u4efb\u52a1\u6a21\u5f0f\uff09\u53d8\u6210\u7eaf\u540e\u53f0\u3001\u96f6\u5f39\u7a97\u7684 CLI \u4e0e MCP \u5b50\u4ee3\u7406\uff0c\u4f9b Antigravity / Codex / Claude Code / Cursor \u76f4\u63a5\u8c03\u7528 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
           "url": "https://github.com/hejingzhouai/geminidock",
-          "stars": 967,
+          "stars": 969,
           "language": "Python"
         }
       ]
@@ -518,37 +518,37 @@
     {
       "name": "Cursor",
       "category": "tool",
-      "count": 30,
+      "count": 29,
       "reddit_count": 0,
-      "github_count": 30,
+      "github_count": 29,
       "posts": [],
       "repos": [
         {
           "name": "mirabase/mirabase",
           "description": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files, searchable knowledge ",
           "url": "https://github.com/mirabase/mirabase",
-          "stars": 1218,
+          "stars": 1235,
           "language": "TypeScript"
         },
         {
           "name": "hejingzhouai/geminidock",
           "description": "GeminiDock\uff1a\u628a macOS \u672c\u673a Gemini.app\uff08\u4efb\u52a1\u6a21\u5f0f\uff09\u53d8\u6210\u7eaf\u540e\u53f0\u3001\u96f6\u5f39\u7a97\u7684 CLI \u4e0e MCP \u5b50\u4ee3\u7406\uff0c\u4f9b Antigravity / Codex / Claude Code / Cursor \u76f4\u63a5\u8c03\u7528 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
           "url": "https://github.com/hejingzhouai/geminidock",
-          "stars": 967,
+          "stars": 969,
           "language": "Python"
         },
         {
           "name": "clipy-recorder/claude-watch-video",
           "description": "Let Claude watch videos: /watch a YouTube video, a Loom link or an MP4 in Claude Code (or Codex, Cursor) and get answers with timestamps. No account. Powered by Clipy.",
           "url": "https://github.com/clipy-recorder/claude-watch-video",
-          "stars": 776,
+          "stars": 778,
           "language": "PowerShell"
         },
         {
           "name": "clipy-recorder/video-to-markdown",
           "description": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
           "url": "https://github.com/clipy-recorder/video-to-markdown",
-          "stars": 771,
+          "stars": 774,
           "language": "Shell"
         },
         {
@@ -563,44 +563,44 @@
     {
       "name": "DeepSeek",
       "category": "llm",
-      "count": 22,
+      "count": 23,
       "reddit_count": 0,
-      "github_count": 22,
+      "github_count": 23,
       "posts": [],
       "repos": [
         {
           "name": "nexu-io/opengame",
           "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat",
           "url": "https://github.com/nexu-io/opengame",
-          "stars": 7467,
+          "stars": 7487,
           "language": "TypeScript"
         },
         {
           "name": "lymvista/DeskDive",
           "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
           "url": "https://github.com/lymvista/DeskDive",
-          "stars": 5373,
+          "stars": 5520,
           "language": "Rust"
         },
         {
           "name": "nexu-io/opentv",
           "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
           "url": "https://github.com/nexu-io/opentv",
-          "stars": 2198,
+          "stars": 2233,
           "language": "TypeScript"
         },
         {
           "name": "chen9965/shift",
           "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
           "url": "https://github.com/chen9965/shift",
-          "stars": 1406,
+          "stars": 1408,
           "language": "JavaScript"
         },
         {
           "name": "yushu-ing/MacOverseas",
           "description": "\u3010Mac\u89e3\u9501\u52a9\u624b / MacOverseas\u3011\u5f00\u6e90\u539f\u751f macOS \u8de8\u533a\u89e3\u9501\u4e0e Siri \u5927\u6a21\u578b\u4f34\u4fa3\uff1a\u514d\u5173 SIP \u89e3\u9501 Siri \u63a5 Claude\u00b7DeepSeek\u00b7GPT\u00b7Gemini / Apple News / \u56fd\u9645\u5730\u56fe / \u79c1\u5bc6\u4ee3\u7406\uff0c\u53ca\u56fd\u884c Apple \u667a\u80fd\u3002Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Map",
           "url": "https://github.com/yushu-ing/MacOverseas",
-          "stars": 1362,
+          "stars": 1378,
           "language": "Swift"
         }
       ]
@@ -608,134 +608,134 @@
     {
       "name": "Ollama",
       "category": "infra",
-      "count": 19,
+      "count": 20,
       "reddit_count": 0,
-      "github_count": 19,
+      "github_count": 20,
       "posts": [],
       "repos": [
         {
           "name": "51bodila/all-uncensored-ai",
           "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
           "url": "https://github.com/51bodila/all-uncensored-ai",
-          "stars": 8416,
+          "stars": 8427,
           "language": "Python"
         },
         {
           "name": "lymvista/DeskDive",
           "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
           "url": "https://github.com/lymvista/DeskDive",
-          "stars": 5373,
+          "stars": 5520,
           "language": "Rust"
         },
         {
           "name": "codeWithNitish01/OpenUltron",
           "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Sta",
           "url": "https://github.com/codeWithNitish01/OpenUltron",
-          "stars": 3066,
+          "stars": 3150,
           "language": "Python"
         },
         {
           "name": "web-casa/divemakeup",
           "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
           "url": "https://github.com/web-casa/divemakeup",
-          "stars": 1335,
+          "stars": 1352,
           "language": "Go"
         },
         {
           "name": "lumtekvn/lumreels",
           "description": "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, C",
           "url": "https://github.com/lumtekvn/lumreels",
-          "stars": 981,
+          "stars": 984,
           "language": "JavaScript"
-        }
-      ]
-    },
-    {
-      "name": "FastAPI",
-      "category": "python",
-      "count": 17,
-      "reddit_count": 0,
-      "github_count": 17,
-      "posts": [],
-      "repos": [
-        {
-          "name": "StanislavV01/pdfctx",
-          "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
-          "url": "https://github.com/StanislavV01/pdfctx",
-          "stars": 1105,
-          "language": "Python"
-        },
-        {
-          "name": "synvia-corp/Open-Higgsfield",
-          "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on ",
-          "url": "https://github.com/synvia-corp/Open-Higgsfield",
-          "stars": 388,
-          "language": "JavaScript"
-        },
-        {
-          "name": "yaojingang/AIChat",
-          "description": "AIChat \u2014 \u5f00\u6e90\u4f01\u4e1a\u7ea7\u591a\u7ad9\u70b9 AI Agent \u667a\u80fd\u5ba2\u670d\u3001\u8425\u9500\u7559\u8d44\u4e0e\u4eba\u673a\u534f\u540c\u7cfb\u7edf\uff08\u6d6e\u7a97\u6302\u4ef6 + \u72ec\u7acb\u5bf9\u8bdd\u9875 + Hybrid RAG + FAQ \u95e8\u6237 + CLI \u96f6\u505c\u673a\u70ed\u53d1\u5e03\uff09\uff0c\u53ef\u901a\u8fc7 www.liekan.com \u5728\u7ebf\u4f53\u9a8c",
-          "url": "https://github.com/yaojingang/AIChat",
-          "stars": 244,
-          "language": "TypeScript"
-        },
-        {
-          "name": "nickhuuu/OfferBuddy",
-          "description": "AI Technical Interview Coach powered by Multi-Agent, GraphRAG & MCP \u2014 Resume deep-dives, live coding judge & recording review | \u57fa\u4e8e Multi-Agent\u3001GraphRAG \u4e0e MCP \u7684 AI \u6280\u672f\u9762\u8bd5\u4e0e\u5b9e\u6218\u590d\u76d8\u5e73\u53f0",
-          "url": "https://github.com/nickhuuu/OfferBuddy",
-          "stars": 182,
-          "language": "Python"
-        },
-        {
-          "name": "Future-Proof-DS/mlops-for-data-scientists",
-          "description": "Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently.",
-          "url": "https://github.com/Future-Proof-DS/mlops-for-data-scientists",
-          "stars": 161,
-          "language": "Python"
         }
       ]
     },
     {
       "name": "Qwen",
       "category": "llm",
-      "count": 17,
+      "count": 19,
       "reddit_count": 0,
-      "github_count": 17,
+      "github_count": 19,
       "posts": [],
       "repos": [
         {
           "name": "alesha-pro/llm.asm",
           "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-re",
           "url": "https://github.com/alesha-pro/llm.asm",
-          "stars": 9396,
+          "stars": 9410,
           "language": "Assembly"
         },
         {
           "name": "yushu-ing/MacOverseas",
           "description": "\u3010Mac\u89e3\u9501\u52a9\u624b / MacOverseas\u3011\u5f00\u6e90\u539f\u751f macOS \u8de8\u533a\u89e3\u9501\u4e0e Siri \u5927\u6a21\u578b\u4f34\u4fa3\uff1a\u514d\u5173 SIP \u89e3\u9501 Siri \u63a5 Claude\u00b7DeepSeek\u00b7GPT\u00b7Gemini / Apple News / \u56fd\u9645\u5730\u56fe / \u79c1\u5bc6\u4ee3\u7406\uff0c\u53ca\u56fd\u884c Apple \u667a\u80fd\u3002Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Map",
           "url": "https://github.com/yushu-ing/MacOverseas",
-          "stars": 1362,
+          "stars": 1378,
           "language": "Swift"
         },
         {
           "name": "web-casa/divemakeup",
           "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
           "url": "https://github.com/web-casa/divemakeup",
-          "stars": 1335,
+          "stars": 1352,
           "language": "Go"
         },
         {
           "name": "ThinkOffApp/tensorfold-iphone",
           "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
           "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-          "stars": 441,
+          "stars": 445,
           "language": "Swift"
         },
         {
           "name": "Hajimi0721owo/HachiMic",
           "description": "\u54c8\u57fa\u9ea6 HachiMic \u00b7 \u9762\u5411 AI Agent \u7684\u672c\u5730\u58f0\u97f3\u5de5\u4f5c\u5ba4\uff1a\u97f3\u8272\u590d\u523b\u3001\u9010\u53e5\u914d\u97f3\u4e0e\u5b9e\u65f6\u8bed\u97f3\u5bf9\u8bdd\uff08Mac MLX / Win CUDA\uff09| Give your AI a voice",
           "url": "https://github.com/Hajimi0721owo/HachiMic",
-          "stars": 207,
+          "stars": 210,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "FastAPI",
+      "category": "python",
+      "count": 19,
+      "reddit_count": 0,
+      "github_count": 19,
+      "posts": [],
+      "repos": [
+        {
+          "name": "StanislavV01/pdfctx",
+          "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+          "url": "https://github.com/StanislavV01/pdfctx",
+          "stars": 1109,
+          "language": "Python"
+        },
+        {
+          "name": "synvia-corp/Open-Higgsfield",
+          "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on ",
+          "url": "https://github.com/synvia-corp/Open-Higgsfield",
+          "stars": 391,
+          "language": "JavaScript"
+        },
+        {
+          "name": "yaojingang/AIChat",
+          "description": "AIChat \u2014 \u5f00\u6e90\u4f01\u4e1a\u7ea7\u591a\u7ad9\u70b9 AI Agent \u667a\u80fd\u5ba2\u670d\u3001\u8425\u9500\u7559\u8d44\u4e0e\u4eba\u673a\u534f\u540c\u7cfb\u7edf\uff08\u6d6e\u7a97\u6302\u4ef6 + \u72ec\u7acb\u5bf9\u8bdd\u9875 + Hybrid RAG + FAQ \u95e8\u6237 + CLI \u96f6\u505c\u673a\u70ed\u53d1\u5e03\uff09\uff0c\u53ef\u901a\u8fc7 www.liekan.com \u5728\u7ebf\u4f53\u9a8c",
+          "url": "https://github.com/yaojingang/AIChat",
+          "stars": 247,
+          "language": "TypeScript"
+        },
+        {
+          "name": "nickhuuu/OfferBuddy",
+          "description": "AI Technical Interview Coach powered by Multi-Agent, GraphRAG & MCP \u2014 Resume deep-dives, live coding judge & recording review | \u57fa\u4e8e Multi-Agent\u3001GraphRAG \u4e0e MCP \u7684 AI \u6280\u672f\u9762\u8bd5\u4e0e\u5b9e\u6218\u590d\u76d8\u5e73\u53f0",
+          "url": "https://github.com/nickhuuu/OfferBuddy",
+          "stars": 204,
+          "language": "Python"
+        },
+        {
+          "name": "Future-Proof-DS/mlops-for-data-scientists",
+          "description": "Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently.",
+          "url": "https://github.com/Future-Proof-DS/mlops-for-data-scientists",
+          "stars": 162,
           "language": "Python"
         }
       ]
@@ -743,44 +743,44 @@
     {
       "name": "Anthropic",
       "category": "llm",
-      "count": 14,
+      "count": 13,
       "reddit_count": 0,
-      "github_count": 14,
+      "github_count": 13,
       "posts": [],
       "repos": [
         {
           "name": "sherwinvishesh/Intelligent-Model-Router",
           "description": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
           "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
-          "stars": 1110,
+          "stars": 1108,
           "language": "Python"
         },
         {
           "name": "clipy-recorder/claude-code-screen-recorder",
           "description": "Screen recorder for Claude Code: show Claude your screen and talk it through. One-command setup for a Record button, /record and /watch. Open source, powered by Clipy.",
           "url": "https://github.com/clipy-recorder/claude-code-screen-recorder",
-          "stars": 790,
+          "stars": 797,
           "language": "PowerShell"
         },
         {
           "name": "clipy-recorder/claude-watch-video",
           "description": "Let Claude watch videos: /watch a YouTube video, a Loom link or an MP4 in Claude Code (or Codex, Cursor) and get answers with timestamps. No account. Powered by Clipy.",
           "url": "https://github.com/clipy-recorder/claude-watch-video",
-          "stars": 776,
+          "stars": 778,
           "language": "PowerShell"
-        },
-        {
-          "name": "enwove/flyx",
-          "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary \u2014 native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
-          "url": "https://github.com/enwove/flyx",
-          "stars": 403,
-          "language": "C++"
         },
         {
           "name": "dreamshiftdev/dreamshift",
           "description": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
           "url": "https://github.com/dreamshiftdev/dreamshift",
-          "stars": 360,
+          "stars": 366,
+          "language": "TypeScript"
+        },
+        {
+          "name": "ArtificialAnalysis/Tokedex",
+          "description": "Open-source LLM gateway and router. Use any model in Claude Code, Codex or your custom agent, routed on Artificial Analysis benchmarks. Self-hosted, with observability, budgets and failover.",
+          "url": "https://github.com/ArtificialAnalysis/Tokedex",
+          "stars": 324,
           "language": "TypeScript"
         }
       ]
@@ -788,16 +788,16 @@
     {
       "name": "ChatGPT",
       "category": "llm",
-      "count": 13,
+      "count": 12,
       "reddit_count": 0,
-      "github_count": 13,
+      "github_count": 12,
       "posts": [],
       "repos": [
         {
           "name": "yushu-ing/MacOverseas",
           "description": "\u3010Mac\u89e3\u9501\u52a9\u624b / MacOverseas\u3011\u5f00\u6e90\u539f\u751f macOS \u8de8\u533a\u89e3\u9501\u4e0e Siri \u5927\u6a21\u578b\u4f34\u4fa3\uff1a\u514d\u5173 SIP \u89e3\u9501 Siri \u63a5 Claude\u00b7DeepSeek\u00b7GPT\u00b7Gemini / Apple News / \u56fd\u9645\u5730\u56fe / \u79c1\u5bc6\u4ee3\u7406\uff0c\u53ca\u56fd\u884c Apple \u667a\u80fd\u3002Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Map",
           "url": "https://github.com/yushu-ing/MacOverseas",
-          "stars": 1362,
+          "stars": 1378,
           "language": "Swift"
         },
         {
@@ -811,22 +811,67 @@
           "name": "qybaihe/skyphone",
           "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
           "url": "https://github.com/qybaihe/skyphone",
-          "stars": 768,
+          "stars": 825,
           "language": "Rust"
         },
         {
           "name": "ethanplusai/designtaste",
           "description": "Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
           "url": "https://github.com/ethanplusai/designtaste",
-          "stars": 381,
+          "stars": 382,
           "language": "JavaScript"
         },
         {
           "name": "ConnectChats/ConnectChats",
           "description": "Open-source MCP server to connect WhatsApp, Telegram, Signal, Slack and more to Claude, ChatGPT, and Gemini",
           "url": "https://github.com/ConnectChats/ConnectChats",
-          "stars": 333,
+          "stars": 334,
           "language": "Go"
+        }
+      ]
+    },
+    {
+      "name": "PyTorch",
+      "category": "ml",
+      "count": 12,
+      "reddit_count": 0,
+      "github_count": 12,
+      "posts": [],
+      "repos": [
+        {
+          "name": "ds-kimi/keytremor",
+          "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+          "url": "https://github.com/ds-kimi/keytremor",
+          "stars": 805,
+          "language": "Python"
+        },
+        {
+          "name": "l0K1ngg/how-to-train-your-gpt-zh",
+          "description": "How to Train Your GPT \u4e2d\u6587\u7248\uff1a\u4ece\u96f6\u624b\u5199\u4e00\u4e2a GPT\uff08\u5206\u8bcd\u3001\u6ce8\u610f\u529b\u3001\u8bad\u7ec3\u3001\u63a8\u7406\u3001LoRA/QLoRA/DPO \u5fae\u8c03\uff09\uff0c\u6bcf\u884c\u4ee3\u7801\u90fd\u6709\u4e2d\u6587\u6ce8\u91ca",
+          "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+          "stars": 802,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "Linus-Ma/CryptoPerpML",
+          "description": "Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and",
+          "url": "https://github.com/Linus-Ma/CryptoPerpML",
+          "stars": 355,
+          "language": "Python"
+        },
+        {
+          "name": "sqwishai/ippon",
+          "description": "Run decision models on your Mac, down to 15 ms for 100 tokens of text, 39 ms for 10 s of audio, 249 ms for a 1 MP image and under 1 s for a 4 s 720p video, on an M5 Pro. No PyTorch or cloud API.",
+          "url": "https://github.com/sqwishai/ippon",
+          "stars": 159,
+          "language": "Python"
+        },
+        {
+          "name": "dualverse-ai/pocketrl",
+          "description": "Train LLMs with RLVR cheaply: 7B RL on one RTX 5090, 27B on four.",
+          "url": "https://github.com/dualverse-ai/pocketrl",
+          "stars": 145,
+          "language": "Python"
         }
       ]
     },
@@ -876,70 +921,25 @@
       ]
     },
     {
-      "name": "PyTorch",
-      "category": "ml",
+      "name": "pgvector",
+      "category": "vectordb",
       "count": 10,
       "reddit_count": 0,
       "github_count": 10,
       "posts": [],
       "repos": [
         {
-          "name": "ds-kimi/keytremor",
-          "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-          "url": "https://github.com/ds-kimi/keytremor",
-          "stars": 804,
-          "language": "Python"
-        },
-        {
-          "name": "l0K1ngg/how-to-train-your-gpt-zh",
-          "description": "How to Train Your GPT \u4e2d\u6587\u7248\uff1a\u4ece\u96f6\u624b\u5199\u4e00\u4e2a GPT\uff08\u5206\u8bcd\u3001\u6ce8\u610f\u529b\u3001\u8bad\u7ec3\u3001\u63a8\u7406\u3001LoRA/QLoRA/DPO \u5fae\u8c03\uff09\uff0c\u6bcf\u884c\u4ee3\u7801\u90fd\u6709\u4e2d\u6587\u6ce8\u91ca",
-          "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-          "stars": 799,
-          "language": "Jupyter Notebook"
-        },
-        {
-          "name": "Linus-Ma/CryptoPerpML",
-          "description": "Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and",
-          "url": "https://github.com/Linus-Ma/CryptoPerpML",
-          "stars": 355,
-          "language": "Python"
-        },
-        {
-          "name": "sqwishai/ippon",
-          "description": "Run decision models on your Mac, down to 15 ms for 100 tokens of text, 39 ms for 10 s of audio, 249 ms for a 1 MP image and under 1 s for a 4 s 720p video, on an M5 Pro. No PyTorch or cloud API.",
-          "url": "https://github.com/sqwishai/ippon",
-          "stars": 159,
-          "language": "Python"
-        },
-        {
-          "name": "dualverse-ai/pocketrl",
-          "description": "Train LLMs with RLVR cheaply: 7B RL on one RTX 5090, 27B on four.",
-          "url": "https://github.com/dualverse-ai/pocketrl",
-          "stars": 145,
-          "language": "Python"
-        }
-      ]
-    },
-    {
-      "name": "pgvector",
-      "category": "vectordb",
-      "count": 9,
-      "reddit_count": 0,
-      "github_count": 9,
-      "posts": [],
-      "repos": [
-        {
           "name": "corpdock-ai/corpdock",
           "description": "CorpDock (\u4f01\u575e) \u2014 \u9762\u5411\u4e2d\u5c0f\u4f01\u4e1a\u7684\u8f7b\u91cf\u5f00\u6e90\u4f01\u4e1a\u7ea7 AI Agent \u5de5\u4f5c\u53f0\uff5c2C4G \u5355\u673a Docker 3\u5206\u949f\u90e8\u7f72 \u00b7 \u98de\u4e66/\u9489\u9489/\u4f01\u5fae\u4e09\u7aef\u878d\u5408 \u00b7 \u591a\u6a21\u578b/Ollama \u00b7 79% KV\u7f13\u5b58 \u00b7 10\u63a5\u53e3\u53ef\u63d2\u62d4 \u00b7 \u901a\u7528HITL\u5ba1\u6279 | Self-Hosted Enterprise AI Agent",
           "url": "https://github.com/corpdock-ai/corpdock",
-          "stars": 475,
+          "stars": 565,
           "language": "Go"
         },
         {
           "name": "yaojingang/AIChat",
           "description": "AIChat \u2014 \u5f00\u6e90\u4f01\u4e1a\u7ea7\u591a\u7ad9\u70b9 AI Agent \u667a\u80fd\u5ba2\u670d\u3001\u8425\u9500\u7559\u8d44\u4e0e\u4eba\u673a\u534f\u540c\u7cfb\u7edf\uff08\u6d6e\u7a97\u6302\u4ef6 + \u72ec\u7acb\u5bf9\u8bdd\u9875 + Hybrid RAG + FAQ \u95e8\u6237 + CLI \u96f6\u505c\u673a\u70ed\u53d1\u5e03\uff09\uff0c\u53ef\u901a\u8fc7 www.liekan.com \u5728\u7ebf\u4f53\u9a8c",
           "url": "https://github.com/yaojingang/AIChat",
-          "stars": 244,
+          "stars": 247,
           "language": "TypeScript"
         },
         {
@@ -984,7 +984,7 @@
           "name": "Wyatt-Happy/mcp-rag-agent",
           "description": "Secure, decentralized RAG + MCP agent framework: custom tools, file upload, enterprise auth/audit, pluggable vector stores.",
           "url": "https://github.com/Wyatt-Happy/mcp-rag-agent",
-          "stars": 32,
+          "stars": 37,
           "language": "Python"
         },
         {
@@ -995,42 +995,35 @@
           "language": "Python"
         },
         {
-          "name": "Yanyi-He/ai-engineer-roadmap",
-          "description": "An AI Engineer roadmap built from 367 real job descriptions: 127 units, 17 labs, 4 capstones and 381 interview self-checks. \u4e2d\u82f1\u53cc\u8bed",
-          "url": "https://github.com/Yanyi-He/ai-engineer-roadmap",
-          "stars": 14,
-          "language": "Python"
-        },
-        {
           "name": "SwampertR/hanyue-insight",
           "description": "\u8d8a\u754c\u95ee\u6570 Hanyue Insight\uff5c\u4f01\u4e1a\u7ea7\u91d1\u878d ChatBI\u3001\u6570\u636e\u4e2d\u53f0\u6cbb\u7406\uff08\u8840\u7f18/SQL\u6c99\u7bb1/\u8131\u654f\uff09\u4e0e\u6df7\u5408 RAG \u77e5\u8bc6\u56fe\u8c31\u5e73\u53f0 (FastAPI + React + MySQL + Milvus + MCP)",
           "url": "https://github.com/SwampertR/hanyue-insight",
           "stars": 11,
           "language": "TypeScript"
+        },
+        {
+          "name": "RayenFekih/sanad-agentic-rag",
+          "description": "Agentic RAG over Islamic sources: agents search the Quran, tafsir and hadith, and no model writes an answer. Every text is stored source text with its reference, grade and attribution. Python library,",
+          "url": "https://github.com/RayenFekih/sanad-agentic-rag",
+          "stars": 8,
+          "language": "Python"
         }
       ]
     },
     {
       "name": "CUDA",
       "category": "ml",
-      "count": 8,
+      "count": 7,
       "reddit_count": 0,
-      "github_count": 8,
+      "github_count": 7,
       "posts": [],
       "repos": [
         {
           "name": "alesha-pro/llm.asm",
           "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-re",
           "url": "https://github.com/alesha-pro/llm.asm",
-          "stars": 9396,
+          "stars": 9410,
           "language": "Assembly"
-        },
-        {
-          "name": "enwove/flyx",
-          "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary \u2014 native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
-          "url": "https://github.com/enwove/flyx",
-          "stars": 403,
-          "language": "C++"
         },
         {
           "name": "zellige-ai/basinkv",
@@ -1043,8 +1036,15 @@
           "name": "Hajimi0721owo/HachiMic",
           "description": "\u54c8\u57fa\u9ea6 HachiMic \u00b7 \u9762\u5411 AI Agent \u7684\u672c\u5730\u58f0\u97f3\u5de5\u4f5c\u5ba4\uff1a\u97f3\u8272\u590d\u523b\u3001\u9010\u53e5\u914d\u97f3\u4e0e\u5b9e\u65f6\u8bed\u97f3\u5bf9\u8bdd\uff08Mac MLX / Win CUDA\uff09| Give your AI a voice",
           "url": "https://github.com/Hajimi0721owo/HachiMic",
-          "stars": 207,
+          "stars": 210,
           "language": "Python"
+        },
+        {
+          "name": "flufy3d/MemKernel",
+          "description": "128 KB of memory cut DeepSeek's input tokens by 98.6%, same score on 100 long-memory questions. Fixed-size memory for AI agents in C++: no database, no PyTorch. \u7ed9 AI \u7684 128 KB \u8bb0\u5fc6\u5e93\uff1a\u8f93\u5165 Token \u5c11 98.6%\uff0c\u5206\u6570\u4e00\u6837",
+          "url": "https://github.com/flufy3d/MemKernel",
+          "stars": 113,
+          "language": "C++"
         },
         {
           "name": "Morrowmake/fitq",
@@ -1067,14 +1067,14 @@
           "name": "Gradiated/grad",
           "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
           "url": "https://github.com/Gradiated/grad",
-          "stars": 1610,
+          "stars": 1632,
           "language": "Python"
         },
         {
           "name": "l0K1ngg/how-to-train-your-gpt-zh",
           "description": "How to Train Your GPT \u4e2d\u6587\u7248\uff1a\u4ece\u96f6\u624b\u5199\u4e00\u4e2a GPT\uff08\u5206\u8bcd\u3001\u6ce8\u610f\u529b\u3001\u8bad\u7ec3\u3001\u63a8\u7406\u3001LoRA/QLoRA/DPO \u5fae\u8c03\uff09\uff0c\u6bcf\u884c\u4ee3\u7801\u90fd\u6709\u4e2d\u6587\u6ce8\u91ca",
           "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-          "stars": 799,
+          "stars": 802,
           "language": "Jupyter Notebook"
         },
         {
@@ -1101,18 +1101,63 @@
       ]
     },
     {
-      "name": "GitHub Copilot",
-      "category": "tool",
+      "name": "Grok",
+      "category": "llm",
       "count": 6,
       "reddit_count": 0,
       "github_count": 6,
       "posts": [],
       "repos": [
         {
+          "name": "erkamyaman/sleepytoken",
+          "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+          "url": "https://github.com/erkamyaman/sleepytoken",
+          "stars": 2542,
+          "language": "Rust"
+        },
+        {
+          "name": "khang99kl/orca",
+          "description": "orca: run a fleet of bots with your own subscription \u2014 Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
+          "url": "https://github.com/khang99kl/orca",
+          "stars": 512,
+          "language": "Python"
+        },
+        {
+          "name": "openwaka/openwaka",
+          "description": "Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.",
+          "url": "https://github.com/openwaka/openwaka",
+          "stars": 291,
+          "language": "TypeScript"
+        },
+        {
+          "name": "Carm1ne6/jailbreak-every-ai",
+          "description": "One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.",
+          "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
+          "stars": 225,
+          "language": "PowerShell"
+        },
+        {
+          "name": "MaxInGaussian/all-in-1-swarm",
+          "description": "Drop-in multi-model /swarm for Google Antigravity \u2014 orchestrate OpenAI Codex (ChatGPT OAuth + image gen), Claude OAuth/API, xAI Grok, GLM-5.4, MiniMax-M4, DeepSeek, Kimi, Qwen, MiMo, Hy4, OpenRouter &",
+          "url": "https://github.com/MaxInGaussian/all-in-1-swarm",
+          "stars": 201,
+          "language": "JavaScript"
+        }
+      ]
+    },
+    {
+      "name": "GitHub Copilot",
+      "category": "tool",
+      "count": 5,
+      "reddit_count": 0,
+      "github_count": 5,
+      "posts": [],
+      "repos": [
+        {
           "name": "alexistb2904/DashHub",
           "description": "Turn an old Android or IOS phone, tablet, Nest Hub or Chromecast TV into a free Stream Deck alternative and touch dashboard for your PC. Home Assistant, Spotify, Discord, Twitch and YouTube, plus one-",
           "url": "https://github.com/alexistb2904/DashHub",
-          "stars": 287,
+          "stars": 289,
           "language": "Python"
         },
         {
@@ -1137,56 +1182,11 @@
           "language": "Rust"
         },
         {
-          "name": "Metafiziks/copilot-studio-agent",
-          "description": "Copilot Studio agent over SharePoint with permission-aware retrieval (counterpart of azd-foundry-search-agent)",
-          "url": "https://github.com/Metafiziks/copilot-studio-agent",
-          "stars": 9,
-          "language": "Python"
-        }
-      ]
-    },
-    {
-      "name": "Grok",
-      "category": "llm",
-      "count": 6,
-      "reddit_count": 0,
-      "github_count": 6,
-      "posts": [],
-      "repos": [
-        {
-          "name": "erkamyaman/sleepytoken",
-          "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-          "url": "https://github.com/erkamyaman/sleepytoken",
-          "stars": 2523,
-          "language": "Rust"
-        },
-        {
-          "name": "khang99kl/orca",
-          "description": "orca: run a fleet of bots with your own subscription \u2014 Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
-          "url": "https://github.com/khang99kl/orca",
-          "stars": 513,
-          "language": "Python"
-        },
-        {
-          "name": "openwaka/openwaka",
-          "description": "Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.",
-          "url": "https://github.com/openwaka/openwaka",
-          "stars": 289,
+          "name": "willmartAQE/SyndicateAI",
+          "description": "Local-first AI coding assistant & Cursor/Copilot alternative (macOS, Windows, Linux). Powered by Tauri, Rust & Ollama with E2E encrypted distributed micro-tasks.",
+          "url": "https://github.com/willmartAQE/SyndicateAI",
+          "stars": 6,
           "language": "TypeScript"
-        },
-        {
-          "name": "Carm1ne6/jailbreak-every-ai",
-          "description": "One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.",
-          "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
-          "stars": 221,
-          "language": "PowerShell"
-        },
-        {
-          "name": "MaxInGaussian/all-in-1-swarm",
-          "description": "Drop-in multi-model /swarm for Google Antigravity \u2014 orchestrate OpenAI Codex (ChatGPT OAuth + image gen), Claude OAuth/API, xAI Grok, GLM-5.4, MiniMax-M4, DeepSeek, Kimi, Qwen, MiMo, Hy4, OpenRouter &",
-          "url": "https://github.com/MaxInGaussian/all-in-1-swarm",
-          "stars": 198,
-          "language": "JavaScript"
         }
       ]
     },
@@ -1202,14 +1202,14 @@
           "name": "zhu-j-faceonlive/Chotu-TTS",
           "description": "One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.",
           "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
-          "stars": 292,
+          "stars": 322,
           "language": "JavaScript"
         },
         {
           "name": "zjmdong/studypal",
           "description": "\ud83d\udc46 Point at a step on paper, ask out loud, get a hint for that step. A nonintrusive multi-modal AI tutor \u00b7 \u4f1a\u770b\u7eb8\u9762\u7684\u65e0\u611f\u591a\u6a21\u6001AI \u5b66\u4e60\u4f19\u4f34",
           "url": "https://github.com/zjmdong/studypal",
-          "stars": 136,
+          "stars": 143,
           "language": "Rust"
         },
         {
@@ -1247,7 +1247,7 @@
           "name": "Gradiated/grad",
           "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
           "url": "https://github.com/Gradiated/grad",
-          "stars": 1610,
+          "stars": 1632,
           "language": "Python"
         },
         {
@@ -1285,14 +1285,14 @@
           "name": "mirabase/mirabase",
           "description": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files, searchable knowledge ",
           "url": "https://github.com/mirabase/mirabase",
-          "stars": 1218,
+          "stars": 1235,
           "language": "TypeScript"
         },
         {
           "name": "langchain-samples/Persistent-Agent",
           "description": "Persistent Agent is a proactive, always-on, goal-oriented agent. Think Muse or Instinct, but for the enterprise. Comes with memory, browser use, hundreds of tools, and proactive playbooks it can run i",
           "url": "https://github.com/langchain-samples/Persistent-Agent",
-          "stars": 253,
+          "stars": 255,
           "language": "Python"
         },
         {
@@ -1308,6 +1308,44 @@
           "url": "https://github.com/dhruv608/genai-notes",
           "stars": 5,
           "language": "HTML"
+        }
+      ]
+    },
+    {
+      "name": "Qdrant",
+      "category": "vectordb",
+      "count": 4,
+      "reddit_count": 0,
+      "github_count": 4,
+      "posts": [],
+      "repos": [
+        {
+          "name": "Aiden-ML/Vector-RAG",
+          "description": "\u4f01\u4e1a\u77e5\u8bc6\u5e93\u4e0e\u6570\u636e\u5de5\u4f5c\u53f0\uff0c\u63d0\u4f9b\u6570\u636e\u4e2d\u53f0\u3001\u8fd0\u884c\u8f68\u8ff9\u548c\u56de\u5f52\u8bc4\u6d4b",
+          "url": "https://github.com/Aiden-ML/Vector-RAG",
+          "stars": 37,
+          "language": "TypeScript"
+        },
+        {
+          "name": "warifmust/maktabah-knowledge-base",
+          "description": "Open-source, plug-and-play Islamic RAG knowledge bases (Hadith, Dua, Fiqh, Tafsir) with pre-computed vector embeddings for pgvector, Qdrant, and Agenta.",
+          "url": "https://github.com/warifmust/maktabah-knowledge-base",
+          "stars": 14,
+          "language": "Python"
+        },
+        {
+          "name": "VandanaSh178/DocuMind-AI",
+          "description": "Intelligent Document Assistant using RAG, Qdrant, Cohere and Groq",
+          "url": "https://github.com/VandanaSh178/DocuMind-AI",
+          "stars": 9,
+          "language": "Python"
+        },
+        {
+          "name": "liuwhao/kb-builder",
+          "description": "Batch-import documents into 10 RAG platforms and stores, including RAGFlow, Dify, Elasticsearch and PostgreSQL. Preview Excel sheets and trace search hits back to the source. \u684c\u9762\u4e0e\u547d\u4ee4\u884c\u6279\u91cf\u5165\u5e93\uff0c\u6309\u5de5\u4f5c\u8868\u9884\u89c8\uff0c\u6309\u539f\u6587\u9a8c\u8bc1\u68c0\u7d22",
+          "url": "https://github.com/liuwhao/kb-builder",
+          "stars": 4,
+          "language": "Python"
         }
       ]
     },
@@ -1375,13 +1413,13 @@
           "name": "Scorp1o117/plinth",
           "description": "One-click local LLM inference for Windows: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves an OpenAI-compatible API",
           "url": "https://github.com/Scorp1o117/plinth",
-          "stars": 205,
+          "stars": 206,
           "language": "Rust"
         }
       ]
     },
     {
-      "name": "Qdrant",
+      "name": "Milvus",
       "category": "vectordb",
       "count": 3,
       "reddit_count": 0,
@@ -1389,41 +1427,10 @@
       "posts": [],
       "repos": [
         {
-          "name": "Aiden-ML/Vector-RAG",
-          "description": "\u4f01\u4e1a\u77e5\u8bc6\u5e93\u4e0e\u6570\u636e\u5de5\u4f5c\u53f0\uff0c\u63d0\u4f9b\u6570\u636e\u4e2d\u53f0\u3001\u8fd0\u884c\u8f68\u8ff9\u548c\u56de\u5f52\u8bc4\u6d4b",
-          "url": "https://github.com/Aiden-ML/Vector-RAG",
-          "stars": 35,
-          "language": "TypeScript"
-        },
-        {
-          "name": "warifmust/maktabah-knowledge-base",
-          "description": "Open-source, plug-and-play Islamic RAG knowledge bases (Hadith, Dua, Fiqh, Tafsir) with pre-computed vector embeddings for pgvector, Qdrant, and Agenta.",
-          "url": "https://github.com/warifmust/maktabah-knowledge-base",
-          "stars": 14,
-          "language": "Python"
-        },
-        {
-          "name": "VandanaSh178/DocuMind-AI",
-          "description": "Intelligent Document Assistant using RAG, Qdrant, Cohere and Groq",
-          "url": "https://github.com/VandanaSh178/DocuMind-AI",
-          "stars": 9,
-          "language": "Python"
-        }
-      ]
-    },
-    {
-      "name": "Milvus",
-      "category": "vectordb",
-      "count": 2,
-      "reddit_count": 0,
-      "github_count": 2,
-      "posts": [],
-      "repos": [
-        {
           "name": "Wyatt-Happy/mcp-rag-agent",
           "description": "Secure, decentralized RAG + MCP agent framework: custom tools, file upload, enterprise auth/audit, pluggable vector stores.",
           "url": "https://github.com/Wyatt-Happy/mcp-rag-agent",
-          "stars": 32,
+          "stars": 37,
           "language": "Python"
         },
         {
@@ -1432,6 +1439,85 @@
           "url": "https://github.com/SwampertR/hanyue-insight",
           "stars": 11,
           "language": "TypeScript"
+        },
+        {
+          "name": "liuwhao/kb-builder",
+          "description": "Batch-import documents into 10 RAG platforms and stores, including RAGFlow, Dify, Elasticsearch and PostgreSQL. Preview Excel sheets and trace search hits back to the source. \u684c\u9762\u4e0e\u547d\u4ee4\u884c\u6279\u91cf\u5165\u5e93\uff0c\u6309\u5de5\u4f5c\u8868\u9884\u89c8\uff0c\u6309\u539f\u6587\u9a8c\u8bc1\u68c0\u7d22",
+          "url": "https://github.com/liuwhao/kb-builder",
+          "stars": 4,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "Chroma",
+      "category": "vectordb",
+      "count": 2,
+      "reddit_count": 0,
+      "github_count": 2,
+      "posts": [],
+      "repos": [
+        {
+          "name": "warifmust/maktabah-knowledge-base",
+          "description": "Open-source, plug-and-play Islamic RAG knowledge bases (Hadith, Dua, Fiqh, Tafsir) with pre-computed vector embeddings for pgvector, Qdrant, and Agenta.",
+          "url": "https://github.com/warifmust/maktabah-knowledge-base",
+          "stars": 14,
+          "language": "Python"
+        },
+        {
+          "name": "liuwhao/kb-builder",
+          "description": "Batch-import documents into 10 RAG platforms and stores, including RAGFlow, Dify, Elasticsearch and PostgreSQL. Preview Excel sheets and trace search hits back to the source. \u684c\u9762\u4e0e\u547d\u4ee4\u884c\u6279\u91cf\u5165\u5e93\uff0c\u6309\u5de5\u4f5c\u8868\u9884\u89c8\uff0c\u6309\u539f\u6587\u9a8c\u8bc1\u68c0\u7d22",
+          "url": "https://github.com/liuwhao/kb-builder",
+          "stars": 4,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "Hugging Face",
+      "category": "ml",
+      "count": 2,
+      "reddit_count": 0,
+      "github_count": 2,
+      "posts": [],
+      "repos": [
+        {
+          "name": "Scorp1o117/plinth",
+          "description": "One-click local LLM inference for Windows: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves an OpenAI-compatible API",
+          "url": "https://github.com/Scorp1o117/plinth",
+          "stars": 206,
+          "language": "Rust"
+        },
+        {
+          "name": "zhu-j-faceonlive/Vidu-S3",
+          "description": "Vidu S3 Avatar: turn one photo and a voice clip into a lip-synced talking video. Integration guides (Python, JavaScript, REST, MCP), runnable examples and a live demo. Unofficial community fork.",
+          "url": "https://github.com/zhu-j-faceonlive/Vidu-S3",
+          "stars": 179,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "Mistral",
+      "category": "llm",
+      "count": 2,
+      "reddit_count": 0,
+      "github_count": 2,
+      "posts": [],
+      "repos": [
+        {
+          "name": "MANMAY01-bug/local-llm-chat-ui",
+          "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+          "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+          "stars": 212,
+          "language": "CMake"
+        },
+        {
+          "name": "zach0028/oxil",
+          "description": "Pure Rust + Direct Metal 4 LLM/VLM inference engine for Apple Silicon (Qwen4 & Mistral 5 95B). https://oxil.dev",
+          "url": "https://github.com/zach0028/oxil",
+          "stars": 179,
+          "language": "Rust"
         }
       ]
     },
@@ -1460,115 +1546,6 @@
       ]
     },
     {
-      "name": "Mistral",
-      "category": "llm",
-      "count": 2,
-      "reddit_count": 0,
-      "github_count": 2,
-      "posts": [],
-      "repos": [
-        {
-          "name": "MANMAY01-bug/local-llm-chat-ui",
-          "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
-          "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
-          "stars": 212,
-          "language": "CMake"
-        },
-        {
-          "name": "zach0028/oxil",
-          "description": "Pure Rust + Direct Metal 4 LLM/VLM inference engine for Apple Silicon (Qwen4 & Mistral 5 95B). https://oxil.dev",
-          "url": "https://github.com/zach0028/oxil",
-          "stars": 172,
-          "language": "Rust"
-        }
-      ]
-    },
-    {
-      "name": "Pydantic AI",
-      "category": "agent",
-      "count": 1,
-      "reddit_count": 0,
-      "github_count": 1,
-      "posts": [],
-      "repos": [
-        {
-          "name": "agentogami/agentogami",
-          "description": "Fold an idea into a governed AI agent. A resident AI engineer designs, self-tests, and deploys agents on a deterministic PydanticAI kernel with hash-bound human approvals, vault secrets, and MCP.",
-          "url": "https://github.com/agentogami/agentogami",
-          "stars": 8,
-          "language": "Python"
-        }
-      ]
-    },
-    {
-      "name": "LlamaIndex",
-      "category": "agent",
-      "count": 1,
-      "reddit_count": 0,
-      "github_count": 1,
-      "posts": [],
-      "repos": [
-        {
-          "name": "stxnext/docspeaker",
-          "description": "Modular RAG platform: hot-swappable parsing, chunking, retrieval and generation strategies, with local and cloud LLMs via LiteLLM.",
-          "url": "https://github.com/stxnext/docspeaker",
-          "stars": 15,
-          "language": "Python"
-        }
-      ]
-    },
-    {
-      "name": "scikit-learn",
-      "category": "ml",
-      "count": 1,
-      "reddit_count": 0,
-      "github_count": 1,
-      "posts": [],
-      "repos": [
-        {
-          "name": "ckksml/ckksml",
-          "description": "Encrypted inference for scikit-learn, XGBoost and PyTorch models with CKKS homomorphic encryption",
-          "url": "https://github.com/ckksml/ckksml",
-          "stars": 15,
-          "language": "Python"
-        }
-      ]
-    },
-    {
-      "name": "Hugging Face",
-      "category": "ml",
-      "count": 1,
-      "reddit_count": 0,
-      "github_count": 1,
-      "posts": [],
-      "repos": [
-        {
-          "name": "Scorp1o117/plinth",
-          "description": "One-click local LLM inference for Windows: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves an OpenAI-compatible API",
-          "url": "https://github.com/Scorp1o117/plinth",
-          "stars": 205,
-          "language": "Rust"
-        }
-      ]
-    },
-    {
-      "name": "pandas",
-      "category": "python",
-      "count": 1,
-      "reddit_count": 0,
-      "github_count": 1,
-      "posts": [],
-      "repos": [
-        {
-          "name": "khalilur14103026/crypto-accumulation-scanner",
-          "description": "Community-Driven Crypto Accumulation Scanner with Telegram Alerts and Rich Features",
-          "url": "https://github.com/khalilur14103026/crypto-accumulation-scanner",
-          "stars": 163,
-          "language": "HTML"
-        }
-      ]
-    },
-    {
       "name": "Agents SDK",
       "category": "agent",
       "count": 1,
@@ -1581,23 +1558,6 @@
           "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v",
           "url": "https://github.com/51bodila/awesome-chatgpt-trading",
           "stars": 1225,
-          "language": "Python"
-        }
-      ]
-    },
-    {
-      "name": "Chroma",
-      "category": "vectordb",
-      "count": 1,
-      "reddit_count": 0,
-      "github_count": 1,
-      "posts": [],
-      "repos": [
-        {
-          "name": "warifmust/maktabah-knowledge-base",
-          "description": "Open-source, plug-and-play Islamic RAG knowledge bases (Hadith, Dua, Fiqh, Tafsir) with pre-computed vector embeddings for pgvector, Qdrant, and Agenta.",
-          "url": "https://github.com/warifmust/maktabah-knowledge-base",
-          "stars": 14,
           "language": "Python"
         }
       ]
@@ -1620,6 +1580,23 @@
       ]
     },
     {
+      "name": "scikit-learn",
+      "category": "ml",
+      "count": 1,
+      "reddit_count": 0,
+      "github_count": 1,
+      "posts": [],
+      "repos": [
+        {
+          "name": "ckksml/ckksml",
+          "description": "Encrypted inference for scikit-learn, XGBoost and PyTorch models with CKKS homomorphic encryption",
+          "url": "https://github.com/ckksml/ckksml",
+          "stars": 15,
+          "language": "Python"
+        }
+      ]
+    },
+    {
       "name": "TensorFlow",
       "category": "ml",
       "count": 1,
@@ -1637,6 +1614,40 @@
       ]
     },
     {
+      "name": "LlamaIndex",
+      "category": "agent",
+      "count": 1,
+      "reddit_count": 0,
+      "github_count": 1,
+      "posts": [],
+      "repos": [
+        {
+          "name": "stxnext/docspeaker",
+          "description": "Modular RAG platform: hot-swappable parsing, chunking, retrieval and generation strategies, with local and cloud LLMs via LiteLLM.",
+          "url": "https://github.com/stxnext/docspeaker",
+          "stars": 15,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "pandas",
+      "category": "python",
+      "count": 1,
+      "reddit_count": 0,
+      "github_count": 1,
+      "posts": [],
+      "repos": [
+        {
+          "name": "khalilur14103026/crypto-accumulation-scanner",
+          "description": "Community-Driven Crypto Accumulation Scanner with Telegram Alerts and Rich Features",
+          "url": "https://github.com/khalilur14103026/crypto-accumulation-scanner",
+          "stars": 163,
+          "language": "HTML"
+        }
+      ]
+    },
+    {
       "name": "JAX",
       "category": "ml",
       "count": 1,
@@ -1649,6 +1660,23 @@
           "description": "OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights",
           "url": "https://github.com/UCSC-VLAA/OpenEmbed",
           "stars": 69,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "Pydantic AI",
+      "category": "agent",
+      "count": 1,
+      "reddit_count": 0,
+      "github_count": 1,
+      "posts": [],
+      "repos": [
+        {
+          "name": "agentogami/agentogami",
+          "description": "Fold an idea into a governed AI agent. A resident AI engineer designs, self-tests, and deploys agents on a deterministic PydanticAI kernel with hash-bound human approvals, vault secrets, and MCP.",
+          "url": "https://github.com/agentogami/agentogami",
+          "stars": 8,
           "language": "Python"
         }
       ]
