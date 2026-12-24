@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:06:11Z",
+  "generated_at": "2026-12-24T04:09:13Z",
   "reddit": {
     "subreddits": [],
     "failed_subreddits": [
@@ -18,138 +18,138 @@
   "github": {
     "queries": [
       {
-        "q": "topic:llm created:>2026-11-23",
+        "q": "topic:llm created:>2026-11-24",
         "returned": 100,
         "new": 100
       },
       {
-        "q": "topic:ai-agents created:>2026-11-23",
+        "q": "topic:ai-agents created:>2026-11-24",
         "returned": 100,
-        "new": 79
+        "new": 81
       },
       {
-        "q": "topic:rag created:>2026-11-23 stars:>3",
+        "q": "topic:rag created:>2026-11-24 stars:>3",
         "returned": 100,
         "new": 92
       },
       {
-        "q": "topic:mcp created:>2026-11-23",
+        "q": "topic:mcp created:>2026-11-24",
         "returned": 100,
-        "new": 47
+        "new": 49
       },
       {
-        "q": "topic:machine-learning language:python created:>2026-11-23 stars:>10",
-        "returned": 24,
-        "new": 22
+        "q": "topic:machine-learning language:python created:>2026-11-24 stars:>10",
+        "returned": 23,
+        "new": 21
       }
     ],
     "failed_queries": [],
-    "total_repos_scanned": 340,
+    "total_repos_scanned": 343,
     "trend_window_days": 30,
     "top_starred": [
       {
         "name": "morluto/rea",
         "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
         "url": "https://github.com/morluto/rea",
-        "stars": 508844,
+        "stars": 509095,
         "language": "TypeScript"
       },
       {
         "name": "affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
         "url": "https://github.com/affaan-m/ECC",
-        "stars": 327436,
+        "stars": 327541,
         "language": "JavaScript"
       },
       {
         "name": "deepseek-ai/deepseek-harness",
         "description": "DeepSeek Harness: Everything is a Plugin.",
         "url": "https://github.com/deepseek-ai/deepseek-harness",
-        "stars": 299263,
+        "stars": 299408,
         "language": "TypeScript"
       },
       {
         "name": "NousResearch/hermes-agent",
         "description": "The agent that grows with you",
         "url": "https://github.com/NousResearch/hermes-agent",
-        "stars": 275726,
+        "stars": 275798,
         "language": "Python"
       },
       {
         "name": "firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "url": "https://github.com/firecrawl/firecrawl",
-        "stars": 223436,
+        "stars": 223510,
         "language": "TypeScript"
       },
       {
         "name": "DietrichGebert/ponytail",
         "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
         "url": "https://github.com/DietrichGebert/ponytail",
-        "stars": 218795,
+        "stars": 218937,
         "language": "JavaScript"
       },
       {
         "name": "n8n-io/n8n",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
         "url": "https://github.com/n8n-io/n8n",
-        "stars": 215087,
+        "stars": 215200,
         "language": "TypeScript"
       },
       {
         "name": "stablyai/orca",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "url": "https://github.com/stablyai/orca",
-        "stars": 207608,
+        "stars": 208463,
         "language": "TypeScript"
       },
       {
         "name": "ollama/ollama",
         "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
         "url": "https://github.com/ollama/ollama",
-        "stars": 191201,
+        "stars": 191229,
         "language": "Go"
       },
       {
         "name": "Significant-Gravitas/AutoGPT",
         "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
         "url": "https://github.com/Significant-Gravitas/AutoGPT",
-        "stars": 188692,
+        "stars": 188699,
         "language": "Python"
       },
       {
         "name": "f/prompts.chat",
         "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source \u2014 self-host for your organization with complete privacy.",
         "url": "https://github.com/f/prompts.chat",
-        "stars": 180701,
+        "stars": 180724,
         "language": "MDX"
       },
       {
         "name": "huggingface/transformers",
         "description": "\ud83e\udd17 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
         "url": "https://github.com/huggingface/transformers",
-        "stars": 170211,
+        "stars": 170185,
         "language": "Python"
       },
       {
         "name": "Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, e",
         "url": "https://github.com/Graphify-Labs/graphify",
-        "stars": 164337,
+        "stars": 164410,
         "language": "Python"
       },
       {
         "name": "langgenius/dify",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb",
         "url": "https://github.com/langgenius/dify",
-        "stars": 163597,
+        "stars": 163611,
         "language": "Python"
       },
       {
         "name": "farion1231/cc-switch",
         "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
         "url": "https://github.com/farion1231/cc-switch",
-        "stars": 163504,
+        "stars": 163587,
         "language": "Rust"
       }
     ]
@@ -167,35 +167,35 @@
           "name": "walidboulanouar/freefall",
           "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "url": "https://github.com/walidboulanouar/freefall",
-          "stars": 41505,
+          "stars": 41823,
           "language": "Python"
         },
         {
           "name": "wrong-nebula/sculta",
           "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
           "url": "https://github.com/wrong-nebula/sculta",
-          "stars": 36778,
+          "stars": 36966,
           "language": "Rust"
         },
         {
           "name": "gary23w/f-ck_data_brokers",
           "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
           "url": "https://github.com/gary23w/f-ck_data_brokers",
-          "stars": 11526,
+          "stars": 11562,
           "language": "Python"
         },
         {
           "name": "nexu-io/opengame",
           "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat",
           "url": "https://github.com/nexu-io/opengame",
-          "stars": 7537,
+          "stars": 7555,
           "language": "TypeScript"
         },
         {
           "name": "lymvista/DeskDive",
           "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
           "url": "https://github.com/lymvista/DeskDive",
-          "stars": 5810,
+          "stars": 5906,
           "language": "Rust"
         }
       ]
@@ -212,35 +212,35 @@
           "name": "walidboulanouar/freefall",
           "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "url": "https://github.com/walidboulanouar/freefall",
-          "stars": 41505,
+          "stars": 41823,
           "language": "Python"
         },
         {
           "name": "nexu-io/opengame",
           "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat",
           "url": "https://github.com/nexu-io/opengame",
-          "stars": 7537,
+          "stars": 7555,
           "language": "TypeScript"
         },
         {
           "name": "lymvista/DeskDive",
           "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
           "url": "https://github.com/lymvista/DeskDive",
-          "stars": 5810,
+          "stars": 5906,
           "language": "Rust"
         },
         {
           "name": "erkamyaman/sleepytoken",
           "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
           "url": "https://github.com/erkamyaman/sleepytoken",
-          "stars": 2597,
+          "stars": 2614,
           "language": "Rust"
         },
         {
           "name": "nexu-io/opentv",
           "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
           "url": "https://github.com/nexu-io/opentv",
-          "stars": 2337,
+          "stars": 2372,
           "language": "TypeScript"
         }
       ]
@@ -257,21 +257,21 @@
           "name": "gogoymh/ontology-anything",
           "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance \u2014 stateless Rust CLI, HTTP & gRPC engine.",
           "url": "https://github.com/gogoymh/ontology-anything",
-          "stars": 1831,
+          "stars": 1844,
           "language": "Rust"
         },
         {
           "name": "mirabase/mirabase",
           "description": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files, searchable knowledge ",
           "url": "https://github.com/mirabase/mirabase",
-          "stars": 1290,
+          "stars": 1308,
           "language": "TypeScript"
         },
         {
           "name": "StanislavV01/pdfctx",
           "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
           "url": "https://github.com/StanislavV01/pdfctx",
-          "stars": 1187,
+          "stars": 1199,
           "language": "Python"
         },
         {
@@ -293,44 +293,44 @@
     {
       "name": "Codex",
       "category": "tool",
-      "count": 77,
+      "count": 78,
       "reddit_count": 0,
-      "github_count": 77,
+      "github_count": 78,
       "posts": [],
       "repos": [
         {
           "name": "nexu-io/opengame",
           "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat",
           "url": "https://github.com/nexu-io/opengame",
-          "stars": 7537,
+          "stars": 7555,
           "language": "TypeScript"
         },
         {
           "name": "lymvista/DeskDive",
           "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
           "url": "https://github.com/lymvista/DeskDive",
-          "stars": 5810,
+          "stars": 5906,
           "language": "Rust"
         },
         {
           "name": "erkamyaman/sleepytoken",
           "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
           "url": "https://github.com/erkamyaman/sleepytoken",
-          "stars": 2597,
+          "stars": 2614,
           "language": "Rust"
         },
         {
           "name": "nexu-io/opentv",
           "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
           "url": "https://github.com/nexu-io/opentv",
-          "stars": 2337,
+          "stars": 2372,
           "language": "TypeScript"
         },
         {
           "name": "NVlabs/nanolize",
           "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
           "url": "https://github.com/NVlabs/nanolize",
-          "stars": 2069,
+          "stars": 2165,
           "language": "Python"
         }
       ]
@@ -338,44 +338,44 @@
     {
       "name": "Python",
       "category": "language",
-      "count": 57,
+      "count": 53,
       "reddit_count": 0,
-      "github_count": 57,
+      "github_count": 53,
       "posts": [],
       "repos": [
         {
           "name": "gary23w/f-ck_data_brokers",
           "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
           "url": "https://github.com/gary23w/f-ck_data_brokers",
-          "stars": 11526,
+          "stars": 11562,
           "language": "Python"
         },
         {
           "name": "51bodila/all-uncensored-ai",
           "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
           "url": "https://github.com/51bodila/all-uncensored-ai",
-          "stars": 8516,
+          "stars": 8543,
           "language": "Python"
         },
         {
           "name": "codeWithNitish01/OpenUltron",
           "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Sta",
           "url": "https://github.com/codeWithNitish01/OpenUltron",
-          "stars": 3472,
+          "stars": 3568,
           "language": "Python"
         },
         {
           "name": "future-agi/omega",
           "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
           "url": "https://github.com/future-agi/omega",
-          "stars": 2979,
+          "stars": 2997,
           "language": "TypeScript"
         },
         {
           "name": "51bodila/awesome-chatgpt-trading",
           "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v",
           "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-          "stars": 1226,
+          "stars": 1227,
           "language": "Python"
         }
       ]
@@ -383,120 +383,75 @@
     {
       "name": "Gemini",
       "category": "llm",
-      "count": 49,
+      "count": 51,
       "reddit_count": 0,
-      "github_count": 49,
+      "github_count": 51,
       "posts": [],
       "repos": [
         {
           "name": "walidboulanouar/freefall",
           "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "url": "https://github.com/walidboulanouar/freefall",
-          "stars": 41505,
+          "stars": 41823,
           "language": "Python"
         },
         {
           "name": "lymvista/DeskDive",
           "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
           "url": "https://github.com/lymvista/DeskDive",
-          "stars": 5810,
+          "stars": 5906,
           "language": "Rust"
         },
         {
           "name": "erkamyaman/sleepytoken",
           "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
           "url": "https://github.com/erkamyaman/sleepytoken",
-          "stars": 2597,
+          "stars": 2614,
           "language": "Rust"
         },
         {
           "name": "yushu-ing/MacOverseas",
           "description": "\u3010Mac\u89e3\u9501\u52a9\u624b / MacOverseas\u3011\u5f00\u6e90\u539f\u751f macOS \u8de8\u533a\u89e3\u9501\u4e0e Siri \u5927\u6a21\u578b\u4f34\u4fa3\uff1a\u514d\u5173 SIP \u89e3\u9501 Siri \u63a5 Claude\u00b7DeepSeek\u00b7GPT\u00b7Gemini / Apple News / \u56fd\u9645\u5730\u56fe / \u79c1\u5bc6\u4ee3\u7406\uff0c\u53ca\u56fd\u884c Apple \u667a\u80fd\u3002Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Map",
           "url": "https://github.com/yushu-ing/MacOverseas",
-          "stars": 1438,
+          "stars": 1486,
           "language": "Swift"
         },
         {
           "name": "web-casa/divemakeup",
           "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
           "url": "https://github.com/web-casa/divemakeup",
-          "stars": 1387,
+          "stars": 1399,
           "language": "Go"
-        }
-      ]
-    },
-    {
-      "name": "OpenAI",
-      "category": "llm",
-      "count": 33,
-      "reddit_count": 0,
-      "github_count": 33,
-      "posts": [],
-      "repos": [
-        {
-          "name": "walidboulanouar/freefall",
-          "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "url": "https://github.com/walidboulanouar/freefall",
-          "stars": 41505,
-          "language": "Python"
-        },
-        {
-          "name": "lymvista/DeskDive",
-          "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
-          "url": "https://github.com/lymvista/DeskDive",
-          "stars": 5810,
-          "language": "Rust"
-        },
-        {
-          "name": "web-casa/divemakeup",
-          "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
-          "url": "https://github.com/web-casa/divemakeup",
-          "stars": 1387,
-          "language": "Go"
-        },
-        {
-          "name": "51bodila/awesome-chatgpt-trading",
-          "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v",
-          "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-          "stars": 1226,
-          "language": "Python"
-        },
-        {
-          "name": "sherwinvishesh/Intelligent-Model-Router",
-          "description": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
-          "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
-          "stars": 1107,
-          "language": "Python"
         }
       ]
     },
     {
       "name": "Claude Code",
       "category": "agent",
-      "count": 30,
+      "count": 32,
       "reddit_count": 0,
-      "github_count": 30,
+      "github_count": 32,
       "posts": [],
       "repos": [
         {
           "name": "nexu-io/opengame",
           "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat",
           "url": "https://github.com/nexu-io/opengame",
-          "stars": 7537,
+          "stars": 7555,
           "language": "TypeScript"
         },
         {
           "name": "nexu-io/opentv",
           "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
           "url": "https://github.com/nexu-io/opentv",
-          "stars": 2337,
+          "stars": 2372,
           "language": "TypeScript"
         },
         {
           "name": "mirabase/mirabase",
           "description": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files, searchable knowledge ",
           "url": "https://github.com/mirabase/mirabase",
-          "stars": 1290,
+          "stars": 1308,
           "language": "TypeScript"
         },
         {
@@ -510,8 +465,98 @@
           "name": "hejingzhouai/geminidock",
           "description": "GeminiDock\uff1a\u628a macOS \u672c\u673a Gemini.app\uff08\u4efb\u52a1\u6a21\u5f0f\uff09\u53d8\u6210\u7eaf\u540e\u53f0\u3001\u96f6\u5f39\u7a97\u7684 CLI \u4e0e MCP \u5b50\u4ee3\u7406\uff0c\u4f9b Antigravity / Codex / Claude Code / Cursor \u76f4\u63a5\u8c03\u7528 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
           "url": "https://github.com/hejingzhouai/geminidock",
-          "stars": 973,
+          "stars": 976,
           "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "category": "llm",
+      "count": 32,
+      "reddit_count": 0,
+      "github_count": 32,
+      "posts": [],
+      "repos": [
+        {
+          "name": "walidboulanouar/freefall",
+          "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "stars": 41823,
+          "language": "Python"
+        },
+        {
+          "name": "lymvista/DeskDive",
+          "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
+          "url": "https://github.com/lymvista/DeskDive",
+          "stars": 5906,
+          "language": "Rust"
+        },
+        {
+          "name": "web-casa/divemakeup",
+          "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
+          "url": "https://github.com/web-casa/divemakeup",
+          "stars": 1399,
+          "language": "Go"
+        },
+        {
+          "name": "51bodila/awesome-chatgpt-trading",
+          "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v",
+          "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+          "stars": 1227,
+          "language": "Python"
+        },
+        {
+          "name": "sherwinvishesh/Intelligent-Model-Router",
+          "description": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
+          "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
+          "stars": 1107,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "Ollama",
+      "category": "infra",
+      "count": 32,
+      "reddit_count": 0,
+      "github_count": 32,
+      "posts": [],
+      "repos": [
+        {
+          "name": "51bodila/all-uncensored-ai",
+          "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+          "url": "https://github.com/51bodila/all-uncensored-ai",
+          "stars": 8543,
+          "language": "Python"
+        },
+        {
+          "name": "lymvista/DeskDive",
+          "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
+          "url": "https://github.com/lymvista/DeskDive",
+          "stars": 5906,
+          "language": "Rust"
+        },
+        {
+          "name": "codeWithNitish01/OpenUltron",
+          "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Sta",
+          "url": "https://github.com/codeWithNitish01/OpenUltron",
+          "stars": 3568,
+          "language": "Python"
+        },
+        {
+          "name": "web-casa/divemakeup",
+          "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
+          "url": "https://github.com/web-casa/divemakeup",
+          "stars": 1399,
+          "language": "Go"
+        },
+        {
+          "name": "lumtekvn/lumreels",
+          "description": "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, C",
+          "url": "https://github.com/lumtekvn/lumreels",
+          "stars": 993,
+          "language": "JavaScript"
         }
       ]
     },
@@ -527,15 +572,22 @@
           "name": "mirabase/mirabase",
           "description": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files, searchable knowledge ",
           "url": "https://github.com/mirabase/mirabase",
-          "stars": 1290,
+          "stars": 1308,
           "language": "TypeScript"
         },
         {
           "name": "hejingzhouai/geminidock",
           "description": "GeminiDock\uff1a\u628a macOS \u672c\u673a Gemini.app\uff08\u4efb\u52a1\u6a21\u5f0f\uff09\u53d8\u6210\u7eaf\u540e\u53f0\u3001\u96f6\u5f39\u7a97\u7684 CLI \u4e0e MCP \u5b50\u4ee3\u7406\uff0c\u4f9b Antigravity / Codex / Claude Code / Cursor \u76f4\u63a5\u8c03\u7528 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
           "url": "https://github.com/hejingzhouai/geminidock",
-          "stars": 973,
+          "stars": 976,
           "language": "Python"
+        },
+        {
+          "name": "clipy-recorder/claude-watch-video",
+          "description": "Let Claude watch videos: /watch a YouTube video, a Loom link or an MP4 in Claude Code (or Codex, Cursor) and get answers with timestamps. No account. Powered by Clipy.",
+          "url": "https://github.com/clipy-recorder/claude-watch-video",
+          "stars": 791,
+          "language": "PowerShell"
         },
         {
           "name": "clipy-recorder/video-to-markdown",
@@ -545,107 +597,55 @@
           "language": "Shell"
         },
         {
-          "name": "clipy-recorder/claude-watch-video",
-          "description": "Let Claude watch videos: /watch a YouTube video, a Loom link or an MP4 in Claude Code (or Codex, Cursor) and get answers with timestamps. No account. Powered by Clipy.",
-          "url": "https://github.com/clipy-recorder/claude-watch-video",
-          "stars": 789,
-          "language": "PowerShell"
-        },
-        {
           "name": "daugf2527/maiyulao-cad",
           "description": "Maiyulao CAD\uff08\u5356\u9c7c\u4f6c\u770b\u56fe\u738b\uff09: AI\u753bCAD\u56fe\u00b7DeepSeek\u753bCAD\u00b7\u4e0d\u88c5AutoCAD/\u5929\u6b63\u770bDWG\u00b7\u710a\u70b9\u56fe\u00b7\u4e00\u53e5\u8bdd\u751f\u6210\u6237\u578b\u56fe\u00b7DWG\u6279\u91cf\u8f6cPDF\u00b7\u81ea\u52a8\u7b97\u91cf\u00b7AI\u5ba1\u56fe\u67e5\u5047\u5c3a\u5bf8 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win",
           "url": "https://github.com/daugf2527/maiyulao-cad",
-          "stars": 747,
+          "stars": 755,
           "language": "Rust"
-        }
-      ]
-    },
-    {
-      "name": "Ollama",
-      "category": "infra",
-      "count": 29,
-      "reddit_count": 0,
-      "github_count": 29,
-      "posts": [],
-      "repos": [
-        {
-          "name": "51bodila/all-uncensored-ai",
-          "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-          "url": "https://github.com/51bodila/all-uncensored-ai",
-          "stars": 8516,
-          "language": "Python"
-        },
-        {
-          "name": "lymvista/DeskDive",
-          "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
-          "url": "https://github.com/lymvista/DeskDive",
-          "stars": 5810,
-          "language": "Rust"
-        },
-        {
-          "name": "codeWithNitish01/OpenUltron",
-          "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Sta",
-          "url": "https://github.com/codeWithNitish01/OpenUltron",
-          "stars": 3472,
-          "language": "Python"
-        },
-        {
-          "name": "web-casa/divemakeup",
-          "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
-          "url": "https://github.com/web-casa/divemakeup",
-          "stars": 1387,
-          "language": "Go"
-        },
-        {
-          "name": "lumtekvn/lumreels",
-          "description": "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, C",
-          "url": "https://github.com/lumtekvn/lumreels",
-          "stars": 990,
-          "language": "JavaScript"
         }
       ]
     },
     {
       "name": "LangChain",
       "category": "agent",
-      "count": 27,
+      "count": 26,
       "reddit_count": 0,
-      "github_count": 27,
+      "github_count": 26,
       "posts": [],
       "repos": [
         {
           "name": "mirabase/mirabase",
           "description": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files, searchable knowledge ",
           "url": "https://github.com/mirabase/mirabase",
-          "stars": 1290,
+          "stars": 1308,
           "language": "TypeScript"
         },
         {
-          "name": "langchain-samples/Persistent-Agent",
-          "description": "Persistent Agent is a proactive, always-on, goal-oriented agent. Think Muse or Instinct, but for the enterprise. Comes with memory, browser use, hundreds of tools, and proactive playbooks it can run i",
-          "url": "https://github.com/langchain-samples/Persistent-Agent",
-          "stars": 258,
-          "language": "Python"
+          "name": "bearredlabs/chroma-db",
+          "description": "Chroma is an open-source embedding database that stores vectors and their metadata so applications can search documents by meaning.",
+          "url": "https://github.com/bearredlabs/chroma-db",
+          "stars": 96,
+          "language": "Rust"
         },
         {
-          "name": "galihteixeira/langchain",
-          "description": "Builds context-aware LLM applications with chains, agents, retrieval and memory primitives in LangChain.",
-          "url": "https://github.com/galihteixeira/langchain",
-          "stars": 61,
+          "name": "OksanaSolutions35/xinference",
+          "description": "Xinference is a model inference platform that serves open language, image, and speech models behind one unified API.",
+          "url": "https://github.com/OksanaSolutions35/xinference",
+          "stars": 94,
           "language": "Rust"
         },
         {
           "name": "Celiknaledi1987/phidata",
           "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
           "url": "https://github.com/Celiknaledi1987/phidata",
-          "stars": 58,
+          "stars": 94,
           "language": "Rust"
         },
         {
-          "name": "masonzhou848/agno-agents",
-          "description": "Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory management, and a Windows-ready developer CLI.",
-          "url": "https://github.com/masonzhou848/agno-agents",
-          "stars": 55,
+          "name": "Gunesmonica86/milvus",
+          "description": "For ML engineers building vector search, Milvus is the open-source database that stores and indexes embeddings for similarity queries.",
+          "url": "https://github.com/Gunesmonica86/milvus",
+          "stars": 93,
           "language": "Rust"
         }
       ]
@@ -653,44 +653,44 @@
     {
       "name": "DeepSeek",
       "category": "llm",
-      "count": 22,
+      "count": 23,
       "reddit_count": 0,
-      "github_count": 22,
+      "github_count": 23,
       "posts": [],
       "repos": [
         {
           "name": "nexu-io/opengame",
           "description": "The Super Game Agent \u2014 ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat",
           "url": "https://github.com/nexu-io/opengame",
-          "stars": 7537,
+          "stars": 7555,
           "language": "TypeScript"
         },
         {
           "name": "lymvista/DeskDive",
           "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
           "url": "https://github.com/lymvista/DeskDive",
-          "stars": 5810,
+          "stars": 5906,
           "language": "Rust"
         },
         {
           "name": "nexu-io/opentv",
           "description": "\ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
           "url": "https://github.com/nexu-io/opentv",
-          "stars": 2337,
+          "stars": 2372,
           "language": "TypeScript"
         },
         {
           "name": "yushu-ing/MacOverseas",
           "description": "\u3010Mac\u89e3\u9501\u52a9\u624b / MacOverseas\u3011\u5f00\u6e90\u539f\u751f macOS \u8de8\u533a\u89e3\u9501\u4e0e Siri \u5927\u6a21\u578b\u4f34\u4fa3\uff1a\u514d\u5173 SIP \u89e3\u9501 Siri \u63a5 Claude\u00b7DeepSeek\u00b7GPT\u00b7Gemini / Apple News / \u56fd\u9645\u5730\u56fe / \u79c1\u5bc6\u4ee3\u7406\uff0c\u53ca\u56fd\u884c Apple \u667a\u80fd\u3002Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Map",
           "url": "https://github.com/yushu-ing/MacOverseas",
-          "stars": 1438,
+          "stars": 1486,
           "language": "Swift"
         },
         {
           "name": "chen9965/shift",
           "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
           "url": "https://github.com/chen9965/shift",
-          "stars": 1411,
+          "stars": 1413,
           "language": "JavaScript"
         }
       ]
@@ -698,30 +698,30 @@
     {
       "name": "FastAPI",
       "category": "python",
-      "count": 18,
+      "count": 19,
       "reddit_count": 0,
-      "github_count": 18,
+      "github_count": 19,
       "posts": [],
       "repos": [
         {
           "name": "StanislavV01/pdfctx",
           "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
           "url": "https://github.com/StanislavV01/pdfctx",
-          "stars": 1187,
+          "stars": 1199,
           "language": "Python"
         },
         {
           "name": "synvia-corp/Open-Higgsfield",
           "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on ",
           "url": "https://github.com/synvia-corp/Open-Higgsfield",
-          "stars": 402,
+          "stars": 413,
           "language": "JavaScript"
         },
         {
           "name": "nickhuuu/OfferBuddy",
           "description": "AI Technical Interview Coach powered by Multi-Agent, GraphRAG & MCP \u2014 Resume deep-dives, live coding judge & recording review | \u57fa\u4e8e Multi-Agent\u3001GraphRAG \u4e0e MCP \u7684 AI \u6280\u672f\u9762\u8bd5\u4e0e\u5b9e\u6218\u590d\u76d8\u5e73\u53f0",
           "url": "https://github.com/nickhuuu/OfferBuddy",
-          "stars": 255,
+          "stars": 262,
           "language": "Python"
         },
         {
@@ -735,7 +735,52 @@
           "name": "Future-Proof-DS/mlops-for-data-scientists",
           "description": "Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently.",
           "url": "https://github.com/Future-Proof-DS/mlops-for-data-scientists",
-          "stars": 162,
+          "stars": 163,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "Qwen",
+      "category": "llm",
+      "count": 17,
+      "reddit_count": 0,
+      "github_count": 17,
+      "posts": [],
+      "repos": [
+        {
+          "name": "alesha-pro/llm.asm",
+          "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-re",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "stars": 9450,
+          "language": "Assembly"
+        },
+        {
+          "name": "yushu-ing/MacOverseas",
+          "description": "\u3010Mac\u89e3\u9501\u52a9\u624b / MacOverseas\u3011\u5f00\u6e90\u539f\u751f macOS \u8de8\u533a\u89e3\u9501\u4e0e Siri \u5927\u6a21\u578b\u4f34\u4fa3\uff1a\u514d\u5173 SIP \u89e3\u9501 Siri \u63a5 Claude\u00b7DeepSeek\u00b7GPT\u00b7Gemini / Apple News / \u56fd\u9645\u5730\u56fe / \u79c1\u5bc6\u4ee3\u7406\uff0c\u53ca\u56fd\u884c Apple \u667a\u80fd\u3002Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Map",
+          "url": "https://github.com/yushu-ing/MacOverseas",
+          "stars": 1486,
+          "language": "Swift"
+        },
+        {
+          "name": "web-casa/divemakeup",
+          "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
+          "url": "https://github.com/web-casa/divemakeup",
+          "stars": 1399,
+          "language": "Go"
+        },
+        {
+          "name": "ThinkOffApp/tensorfold-iphone",
+          "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
+          "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+          "stars": 447,
+          "language": "Swift"
+        },
+        {
+          "name": "Hajimi0721owo/HachiMic",
+          "description": "\u54c8\u57fa\u9ea6 HachiMic \u00b7 \u9762\u5411 AI Agent \u7684\u672c\u5730\u58f0\u97f3\u5de5\u4f5c\u5ba4\uff1a\u97f3\u8272\u590d\u523b\u3001\u9010\u53e5\u914d\u97f3\u4e0e\u5b9e\u65f6\u8bed\u97f3\u5bf9\u8bdd\uff08Mac MLX / Win CUDA\uff09| Give your AI a voice",
+          "url": "https://github.com/Hajimi0721owo/HachiMic",
+          "stars": 241,
           "language": "Python"
         }
       ]
@@ -756,131 +801,41 @@
           "language": "Python"
         },
         {
-          "name": "UCSC-VLAA/OpenEmbed",
-          "description": "OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights",
-          "url": "https://github.com/UCSC-VLAA/OpenEmbed",
-          "stars": 70,
-          "language": "Python"
+          "name": "bearredlabs/chroma-db",
+          "description": "Chroma is an open-source embedding database that stores vectors and their metadata so applications can search documents by meaning.",
+          "url": "https://github.com/bearredlabs/chroma-db",
+          "stars": 96,
+          "language": "Rust"
         },
         {
-          "name": "Hazrat-Ali9/RAG-Embeddings-Semantic-Search",
-          "description": "\ud83d\udc2f RAG \ud83e\udd8a Embeddings \ud83d\udc37 Semantic \ud83e\uddab Search \ud83d\udc23 Engineering \ud83e\udd9c is \ud83d\udc38 a \ud83e\udd96 comprehensive \ud83d\udc32 knowledge \ud83e\udd8b and \ud83d\udc0d engineering \ud83d\udc19 dedicated \ud83c\udf3a to \ud83d\udc1b designing \ud83c\udf39 implementing \ud83e\udeb2 evaluating \ud83c\udff5 and \ud83d\udc33 optimizing \ud83e\udd86 intelligent ",
-          "url": "https://github.com/Hazrat-Ali9/RAG-Embeddings-Semantic-Search",
-          "stars": 59,
-          "language": ""
+          "name": "OksanaSolutions35/xinference",
+          "description": "Xinference is a model inference platform that serves open language, image, and speech models behind one unified API.",
+          "url": "https://github.com/OksanaSolutions35/xinference",
+          "stars": 94,
+          "language": "Rust"
         },
         {
-          "name": "DeployNet552/privategpt",
-          "description": "PrivateGPT is a local question-answering tool that lets you chat with your own documents without sending data to the cloud.",
-          "url": "https://github.com/DeployNet552/privategpt",
-          "stars": 54,
+          "name": "Gunesmonica86/milvus",
+          "description": "For ML engineers building vector search, Milvus is the open-source database that stores and indexes embeddings for similarity queries.",
+          "url": "https://github.com/Gunesmonica86/milvus",
+          "stars": 93,
           "language": "Rust"
         },
         {
           "name": "chroy66/pgvector",
           "description": "Open-source vector similarity search for Postgres, from the pgvector project, adding vector columns and indexes for embeddings on Windows and Linux.",
           "url": "https://github.com/chroy66/pgvector",
-          "stars": 53,
+          "stars": 92,
           "language": "Rust"
-        }
-      ]
-    },
-    {
-      "name": "Qwen",
-      "category": "llm",
-      "count": 16,
-      "reddit_count": 0,
-      "github_count": 16,
-      "posts": [],
-      "repos": [
-        {
-          "name": "alesha-pro/llm.asm",
-          "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-re",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "stars": 9438,
-          "language": "Assembly"
-        },
-        {
-          "name": "yushu-ing/MacOverseas",
-          "description": "\u3010Mac\u89e3\u9501\u52a9\u624b / MacOverseas\u3011\u5f00\u6e90\u539f\u751f macOS \u8de8\u533a\u89e3\u9501\u4e0e Siri \u5927\u6a21\u578b\u4f34\u4fa3\uff1a\u514d\u5173 SIP \u89e3\u9501 Siri \u63a5 Claude\u00b7DeepSeek\u00b7GPT\u00b7Gemini / Apple News / \u56fd\u9645\u5730\u56fe / \u79c1\u5bc6\u4ee3\u7406\uff0c\u53ca\u56fd\u884c Apple \u667a\u80fd\u3002Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Map",
-          "url": "https://github.com/yushu-ing/MacOverseas",
-          "stars": 1438,
-          "language": "Swift"
-        },
-        {
-          "name": "web-casa/divemakeup",
-          "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
-          "url": "https://github.com/web-casa/divemakeup",
-          "stars": 1387,
-          "language": "Go"
-        },
-        {
-          "name": "ThinkOffApp/tensorfold-iphone",
-          "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
-          "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
-          "stars": 446,
-          "language": "Swift"
-        },
-        {
-          "name": "Hajimi0721owo/HachiMic",
-          "description": "\u54c8\u57fa\u9ea6 HachiMic \u00b7 \u9762\u5411 AI Agent \u7684\u672c\u5730\u58f0\u97f3\u5de5\u4f5c\u5ba4\uff1a\u97f3\u8272\u590d\u523b\u3001\u9010\u53e5\u914d\u97f3\u4e0e\u5b9e\u65f6\u8bed\u97f3\u5bf9\u8bdd\uff08Mac MLX / Win CUDA\uff09| Give your AI a voice",
-          "url": "https://github.com/Hajimi0721owo/HachiMic",
-          "stars": 236,
-          "language": "Python"
-        }
-      ]
-    },
-    {
-      "name": "PyTorch",
-      "category": "ml",
-      "count": 13,
-      "reddit_count": 0,
-      "github_count": 13,
-      "posts": [],
-      "repos": [
-        {
-          "name": "l0K1ngg/how-to-train-your-gpt-zh",
-          "description": "How to Train Your GPT \u4e2d\u6587\u7248\uff1a\u4ece\u96f6\u624b\u5199\u4e00\u4e2a GPT\uff08\u5206\u8bcd\u3001\u6ce8\u610f\u529b\u3001\u8bad\u7ec3\u3001\u63a8\u7406\u3001LoRA/QLoRA/DPO \u5fae\u8c03\uff09\uff0c\u6bcf\u884c\u4ee3\u7801\u90fd\u6709\u4e2d\u6587\u6ce8\u91ca",
-          "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-          "stars": 807,
-          "language": "Jupyter Notebook"
-        },
-        {
-          "name": "ds-kimi/keytremor",
-          "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-          "url": "https://github.com/ds-kimi/keytremor",
-          "stars": 804,
-          "language": "Python"
-        },
-        {
-          "name": "Linus-Ma/CryptoPerpML",
-          "description": "Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and",
-          "url": "https://github.com/Linus-Ma/CryptoPerpML",
-          "stars": 355,
-          "language": "Python"
-        },
-        {
-          "name": "flufy3d/MemKernel",
-          "description": "128 KB of memory cut DeepSeek's input tokens by 98.6%, same score on 100 long-memory questions. Fixed-size memory for AI agents in C++: no database, no PyTorch. \u7ed9 AI \u7684 128 KB \u8bb0\u5fc6\u5e93\uff1a\u8f93\u5165 Token \u5c11 98.6%\uff0c\u5206\u6570\u4e00\u6837",
-          "url": "https://github.com/flufy3d/MemKernel",
-          "stars": 208,
-          "language": "C++"
-        },
-        {
-          "name": "sqwishai/ippon",
-          "description": "Run decision models on your Mac, down to 15 ms for 100 tokens of text, 39 ms for 10 s of audio, 249 ms for a 1 MP image and under 1 s for a 4 s 720p video, on an M5 Pro. No PyTorch or cloud API.",
-          "url": "https://github.com/sqwishai/ippon",
-          "stars": 161,
-          "language": "Python"
         }
       ]
     },
     {
       "name": "Anthropic",
       "category": "llm",
-      "count": 13,
+      "count": 12,
       "reddit_count": 0,
-      "github_count": 13,
+      "github_count": 12,
       "posts": [],
       "repos": [
         {
@@ -901,21 +856,21 @@
           "name": "clipy-recorder/claude-watch-video",
           "description": "Let Claude watch videos: /watch a YouTube video, a Loom link or an MP4 in Claude Code (or Codex, Cursor) and get answers with timestamps. No account. Powered by Clipy.",
           "url": "https://github.com/clipy-recorder/claude-watch-video",
-          "stars": 789,
+          "stars": 791,
           "language": "PowerShell"
+        },
+        {
+          "name": "erfanzar/inferrax",
+          "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon \u2014 runs 95B MoE models in ~23 GiB RAM",
+          "url": "https://github.com/erfanzar/inferrax",
+          "stars": 409,
+          "language": "Rust"
         },
         {
           "name": "dreamshiftdev/dreamshift",
           "description": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
           "url": "https://github.com/dreamshiftdev/dreamshift",
-          "stars": 394,
-          "language": "TypeScript"
-        },
-        {
-          "name": "ArtificialAnalysis/Tokedex",
-          "description": "Open-source LLM gateway and router. Use any model in Claude Code, Codex or your custom agent, routed on Artificial Analysis benchmarks. Self-hosted, with observability, budgets and failover.",
-          "url": "https://github.com/ArtificialAnalysis/Tokedex",
-          "stars": 333,
+          "stars": 397,
           "language": "TypeScript"
         }
       ]
@@ -932,21 +887,21 @@
           "name": "yushu-ing/MacOverseas",
           "description": "\u3010Mac\u89e3\u9501\u52a9\u624b / MacOverseas\u3011\u5f00\u6e90\u539f\u751f macOS \u8de8\u533a\u89e3\u9501\u4e0e Siri \u5927\u6a21\u578b\u4f34\u4fa3\uff1a\u514d\u5173 SIP \u89e3\u9501 Siri \u63a5 Claude\u00b7DeepSeek\u00b7GPT\u00b7Gemini / Apple News / \u56fd\u9645\u5730\u56fe / \u79c1\u5bc6\u4ee3\u7406\uff0c\u53ca\u56fd\u884c Apple \u667a\u80fd\u3002Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Map",
           "url": "https://github.com/yushu-ing/MacOverseas",
-          "stars": 1438,
+          "stars": 1486,
           "language": "Swift"
         },
         {
           "name": "51bodila/awesome-chatgpt-trading",
           "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v",
           "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-          "stars": 1226,
+          "stars": 1227,
           "language": "Python"
         },
         {
           "name": "qybaihe/skyphone",
           "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
           "url": "https://github.com/qybaihe/skyphone",
-          "stars": 971,
+          "stars": 998,
           "language": "Rust"
         },
         {
@@ -966,46 +921,46 @@
       ]
     },
     {
-      "name": "CUDA",
+      "name": "PyTorch",
       "category": "ml",
-      "count": 8,
+      "count": 12,
       "reddit_count": 0,
-      "github_count": 8,
+      "github_count": 12,
       "posts": [],
       "repos": [
         {
-          "name": "alesha-pro/llm.asm",
-          "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-re",
-          "url": "https://github.com/alesha-pro/llm.asm",
-          "stars": 9438,
-          "language": "Assembly"
+          "name": "l0K1ngg/how-to-train-your-gpt-zh",
+          "description": "How to Train Your GPT \u4e2d\u6587\u7248\uff1a\u4ece\u96f6\u624b\u5199\u4e00\u4e2a GPT\uff08\u5206\u8bcd\u3001\u6ce8\u610f\u529b\u3001\u8bad\u7ec3\u3001\u63a8\u7406\u3001LoRA/QLoRA/DPO \u5fae\u8c03\uff09\uff0c\u6bcf\u884c\u4ee3\u7801\u90fd\u6709\u4e2d\u6587\u6ce8\u91ca",
+          "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+          "stars": 809,
+          "language": "Jupyter Notebook"
         },
         {
-          "name": "zellige-ai/basinkv",
-          "description": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
-          "url": "https://github.com/zellige-ai/basinkv",
-          "stars": 245,
+          "name": "ds-kimi/keytremor",
+          "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+          "url": "https://github.com/ds-kimi/keytremor",
+          "stars": 807,
           "language": "Python"
         },
         {
-          "name": "Hajimi0721owo/HachiMic",
-          "description": "\u54c8\u57fa\u9ea6 HachiMic \u00b7 \u9762\u5411 AI Agent \u7684\u672c\u5730\u58f0\u97f3\u5de5\u4f5c\u5ba4\uff1a\u97f3\u8272\u590d\u523b\u3001\u9010\u53e5\u914d\u97f3\u4e0e\u5b9e\u65f6\u8bed\u97f3\u5bf9\u8bdd\uff08Mac MLX / Win CUDA\uff09| Give your AI a voice",
-          "url": "https://github.com/Hajimi0721owo/HachiMic",
-          "stars": 236,
+          "name": "Linus-Ma/CryptoPerpML",
+          "description": "Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and",
+          "url": "https://github.com/Linus-Ma/CryptoPerpML",
+          "stars": 355,
           "language": "Python"
         },
         {
           "name": "flufy3d/MemKernel",
           "description": "128 KB of memory cut DeepSeek's input tokens by 98.6%, same score on 100 long-memory questions. Fixed-size memory for AI agents in C++: no database, no PyTorch. \u7ed9 AI \u7684 128 KB \u8bb0\u5fc6\u5e93\uff1a\u8f93\u5165 Token \u5c11 98.6%\uff0c\u5206\u6570\u4e00\u6837",
           "url": "https://github.com/flufy3d/MemKernel",
-          "stars": 208,
+          "stars": 224,
           "language": "C++"
         },
         {
-          "name": "Morrowmake/fitq",
-          "description": "FITQ (Fewest-Instruction Trellis Quantization) \u2014 open weight-compression format, GPU quantizer, self-calibration CLI, eval suite, and spec",
-          "url": "https://github.com/Morrowmake/fitq",
-          "stars": 120,
+          "name": "dualverse-ai/pocketrl",
+          "description": "Train LLMs with RLVR cheaply: 7B RL on one RTX 5090, 27B on four.",
+          "url": "https://github.com/dualverse-ai/pocketrl",
+          "stars": 147,
           "language": "Python"
         }
       ]
@@ -1013,9 +968,9 @@
     {
       "name": "LangGraph",
       "category": "agent",
-      "count": 7,
+      "count": 8,
       "reddit_count": 0,
-      "github_count": 7,
+      "github_count": 8,
       "posts": [],
       "repos": [
         {
@@ -1029,73 +984,118 @@
           "name": "masonzhou848/agno-agents",
           "description": "Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory management, and a Windows-ready developer CLI.",
           "url": "https://github.com/masonzhou848/agno-agents",
-          "stars": 55,
+          "stars": 93,
           "language": "Rust"
         },
         {
-          "name": "alexeyjenkins/crewai",
-          "description": "Crewai gives developers a framework for orchestrating role-based AI agents, with task delegation and crew collaboration tools, and runs on Windows for multi-agent workflow automation.",
-          "url": "https://github.com/alexeyjenkins/crewai",
-          "stars": 51,
-          "language": "Rust"
-        },
-        {
-          "name": "OldDat4Bird05/langsmith",
-          "description": "Traces LLM calls and evaluates agent runs with datasets and feedback collection in Langsmith.",
-          "url": "https://github.com/OldDat4Bird05/langsmith",
-          "stars": 47,
+          "name": "Johngoel2000/ragas",
+          "description": "Ragas is an evaluation framework for LLM applications that scores retrieval and generation quality against test datasets.",
+          "url": "https://github.com/Johngoel2000/ragas",
+          "stars": 91,
           "language": "Rust"
         },
         {
           "name": "Mervew2003/langgraph",
           "description": "Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence and human-in-the-loop interrupts. Developers building LLM agent pipelines.",
           "url": "https://github.com/Mervew2003/langgraph",
-          "stars": 43,
+          "stars": 90,
+          "language": "Rust"
+        },
+        {
+          "name": "alexeyjenkins/crewai",
+          "description": "Crewai gives developers a framework for orchestrating role-based AI agents, with task delegation and crew collaboration tools, and runs on Windows for multi-agent workflow automation.",
+          "url": "https://github.com/alexeyjenkins/crewai",
+          "stars": 88,
           "language": "Rust"
         }
       ]
     },
     {
-      "name": "Qdrant",
-      "category": "vectordb",
+      "name": "CUDA",
+      "category": "ml",
+      "count": 8,
+      "reddit_count": 0,
+      "github_count": 8,
+      "posts": [],
+      "repos": [
+        {
+          "name": "alesha-pro/llm.asm",
+          "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-re",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "stars": 9450,
+          "language": "Assembly"
+        },
+        {
+          "name": "zellige-ai/basinkv",
+          "description": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+          "url": "https://github.com/zellige-ai/basinkv",
+          "stars": 245,
+          "language": "Python"
+        },
+        {
+          "name": "Hajimi0721owo/HachiMic",
+          "description": "\u54c8\u57fa\u9ea6 HachiMic \u00b7 \u9762\u5411 AI Agent \u7684\u672c\u5730\u58f0\u97f3\u5de5\u4f5c\u5ba4\uff1a\u97f3\u8272\u590d\u523b\u3001\u9010\u53e5\u914d\u97f3\u4e0e\u5b9e\u65f6\u8bed\u97f3\u5bf9\u8bdd\uff08Mac MLX / Win CUDA\uff09| Give your AI a voice",
+          "url": "https://github.com/Hajimi0721owo/HachiMic",
+          "stars": 241,
+          "language": "Python"
+        },
+        {
+          "name": "flufy3d/MemKernel",
+          "description": "128 KB of memory cut DeepSeek's input tokens by 98.6%, same score on 100 long-memory questions. Fixed-size memory for AI agents in C++: no database, no PyTorch. \u7ed9 AI \u7684 128 KB \u8bb0\u5fc6\u5e93\uff1a\u8f93\u5165 Token \u5c11 98.6%\uff0c\u5206\u6570\u4e00\u6837",
+          "url": "https://github.com/flufy3d/MemKernel",
+          "stars": 224,
+          "language": "C++"
+        },
+        {
+          "name": "Morrowmake/fitq",
+          "description": "FITQ (Fewest-Instruction Trellis Quantization) \u2014 open weight-compression format, GPU quantizer, self-calibration CLI, eval suite, and spec",
+          "url": "https://github.com/Morrowmake/fitq",
+          "stars": 122,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "GitHub Copilot",
+      "category": "tool",
       "count": 7,
       "reddit_count": 0,
       "github_count": 7,
       "posts": [],
       "repos": [
         {
-          "name": "chroy66/pgvector",
-          "description": "Open-source vector similarity search for Postgres, from the pgvector project, adding vector columns and indexes for embeddings on Windows and Linux.",
-          "url": "https://github.com/chroy66/pgvector",
-          "stars": 53,
+          "name": "alexistb2904/DashHub",
+          "description": "Turn an old Android or IOS phone, tablet, Nest Hub or Chromecast TV into a free Stream Deck alternative and touch dashboard for your PC. Home Assistant, Spotify, Discord, Twitch and YouTube, plus one-",
+          "url": "https://github.com/alexistb2904/DashHub",
+          "stars": 296,
+          "language": "Python"
+        },
+        {
+          "name": "kevin-2023-code/job-agent",
+          "description": "Open-source job-search skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: score roles, tailor your r\u00e9sum\u00e9, fill applications up to Submit, track and prep. Uses the TrueInterview MCP.",
+          "url": "https://github.com/kevin-2023-code/job-agent",
+          "stars": 211,
+          "language": "JavaScript"
+        },
+        {
+          "name": "gethrbr/harbor",
+          "description": "Memory and guardrails for AI coding agents",
+          "url": "https://github.com/gethrbr/harbor",
+          "stars": 92,
+          "language": "TypeScript"
+        },
+        {
+          "name": "Forgta/guidance-ai",
+          "description": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them current as processes change.",
+          "url": "https://github.com/Forgta/guidance-ai",
+          "stars": 92,
           "language": "Rust"
         },
         {
-          "name": "daniel-ngo82/qdrant",
-          "description": "Stores, indexes and searches high-dimensional vectors with filtering and payload support in Qdrant.",
-          "url": "https://github.com/daniel-ngo82/qdrant",
-          "stars": 52,
-          "language": "Rust"
-        },
-        {
-          "name": "pixeldev52/redis-vector",
-          "description": "Indexes and queries vector embeddings alongside JSON and hash data directly in Redis Vector.",
-          "url": "https://github.com/pixeldev52/redis-vector",
-          "stars": 52,
-          "language": "Rust"
-        },
-        {
-          "name": "bearredlabs/chroma-db",
-          "description": "Chroma is an open-source embedding database that stores vectors and their metadata so applications can search documents by meaning.",
-          "url": "https://github.com/bearredlabs/chroma-db",
-          "stars": 50,
-          "language": "Rust"
-        },
-        {
-          "name": "CacheTrueRain02/pinecone-cli",
-          "description": "Pinecone Cli is a command line tool that lets you manage Pinecone vector database indexes and records from your terminal.",
-          "url": "https://github.com/CacheTrueRain02/pinecone-cli",
-          "stars": 50,
+          "name": "Querycomm1tdeploy/weave-wandb",
+          "description": "For ML teams running many training runs, Weave Wandb is the tool that logs metrics, traces and artifacts and compares experiments in one dashboard.",
+          "url": "https://github.com/Querycomm1tdeploy/weave-wandb",
+          "stars": 85,
           "language": "Rust"
         }
       ]
@@ -1103,9 +1103,9 @@
     {
       "name": "pgvector",
       "category": "vectordb",
-      "count": 6,
+      "count": 7,
       "reddit_count": 0,
-      "github_count": 6,
+      "github_count": 7,
       "posts": [],
       "repos": [
         {
@@ -1133,59 +1133,59 @@
           "name": "chroy66/pgvector",
           "description": "Open-source vector similarity search for Postgres, from the pgvector project, adding vector columns and indexes for embeddings on Windows and Linux.",
           "url": "https://github.com/chroy66/pgvector",
-          "stars": 53,
+          "stars": 92,
           "language": "Rust"
         },
         {
-          "name": "svetlovtech/capsa",
-          "description": "Personal memory and knowledge base for AI agents \u2014 one person or a small team: OKF Markdown in one PostgreSQL database you run yourself, served over MCP. Search by meaning and by words with no LLM in ",
-          "url": "https://github.com/svetlovtech/capsa",
-          "stars": 49,
-          "language": "Go"
+          "name": "AbhishekLabs6585/supabase-vector",
+          "description": "Supabase Vector; vector database toolkit for embedding storage and similarity search; pgvector indexing, metadata filtering and hybrid queries. AI application developers.",
+          "url": "https://github.com/AbhishekLabs6585/supabase-vector",
+          "stars": 88,
+          "language": "Rust"
         }
       ]
     },
     {
-      "name": "GitHub Copilot",
-      "category": "tool",
-      "count": 6,
+      "name": "Qdrant",
+      "category": "vectordb",
+      "count": 7,
       "reddit_count": 0,
-      "github_count": 6,
+      "github_count": 7,
       "posts": [],
       "repos": [
         {
-          "name": "alexistb2904/DashHub",
-          "description": "Turn an old Android or IOS phone, tablet, Nest Hub or Chromecast TV into a free Stream Deck alternative and touch dashboard for your PC. Home Assistant, Spotify, Discord, Twitch and YouTube, plus one-",
-          "url": "https://github.com/alexistb2904/DashHub",
-          "stars": 293,
-          "language": "Python"
-        },
-        {
-          "name": "kevin-2023-code/job-agent",
-          "description": "Open-source job-search skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: score roles, tailor your r\u00e9sum\u00e9, fill applications up to Submit, track and prep. Uses the TrueInterview MCP.",
-          "url": "https://github.com/kevin-2023-code/job-agent",
-          "stars": 211,
-          "language": "JavaScript"
-        },
-        {
-          "name": "gethrbr/harbor",
-          "description": "Memory and guardrails for AI coding agents",
-          "url": "https://github.com/gethrbr/harbor",
-          "stars": 92,
-          "language": "TypeScript"
-        },
-        {
-          "name": "Querycomm1tdeploy/weave-wandb",
-          "description": "For ML teams running many training runs, Weave Wandb is the tool that logs metrics, traces and artifacts and compares experiments in one dashboard.",
-          "url": "https://github.com/Querycomm1tdeploy/weave-wandb",
-          "stars": 52,
+          "name": "bearredlabs/chroma-db",
+          "description": "Chroma is an open-source embedding database that stores vectors and their metadata so applications can search documents by meaning.",
+          "url": "https://github.com/bearredlabs/chroma-db",
+          "stars": 96,
           "language": "Rust"
         },
         {
-          "name": "Forgta/guidance-ai",
-          "description": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them current as processes change.",
-          "url": "https://github.com/Forgta/guidance-ai",
-          "stars": 51,
+          "name": "chroy66/pgvector",
+          "description": "Open-source vector similarity search for Postgres, from the pgvector project, adding vector columns and indexes for embeddings on Windows and Linux.",
+          "url": "https://github.com/chroy66/pgvector",
+          "stars": 92,
+          "language": "Rust"
+        },
+        {
+          "name": "Hemantdong9179/weaviate",
+          "description": "Weaviate is an open-source vector database for semantic and hybrid search. Supports vector embeddings, hybrid BM25 search and self-hosted deployment on Windows.",
+          "url": "https://github.com/Hemantdong9179/weaviate",
+          "stars": 92,
+          "language": "Rust"
+        },
+        {
+          "name": "pixeldev52/redis-vector",
+          "description": "Indexes and queries vector embeddings alongside JSON and hash data directly in Redis Vector.",
+          "url": "https://github.com/pixeldev52/redis-vector",
+          "stars": 90,
+          "language": "Rust"
+        },
+        {
+          "name": "CacheTrueRain02/pinecone-cli",
+          "description": "Pinecone Cli is a command line tool that lets you manage Pinecone vector database indexes and records from your terminal.",
+          "url": "https://github.com/CacheTrueRain02/pinecone-cli",
+          "stars": 89,
           "language": "Rust"
         }
       ]
@@ -1199,39 +1199,84 @@
       "posts": [],
       "repos": [
         {
-          "name": "repodebughub84/pydantic-ai",
-          "description": "Pydantic AI is a Python agent framework that builds LLM-powered applications with type-safe, validated structured outputs.",
-          "url": "https://github.com/repodebughub84/pydantic-ai",
-          "stars": 50,
-          "language": "Rust"
-        },
-        {
-          "name": "OldDat4Bird05/langsmith",
-          "description": "Traces LLM calls and evaluates agent runs with datasets and feedback collection in Langsmith.",
-          "url": "https://github.com/OldDat4Bird05/langsmith",
-          "stars": 47,
-          "language": "Rust"
-        },
-        {
-          "name": "Nairgalih2000/langfuse",
-          "description": "Langfuse gives engineering teams an open source LLM observability platform for tracing prompts and evaluating model output, with self-hosted and cloud deployments plus a Windows SDK.",
-          "url": "https://github.com/Nairgalih2000/langfuse",
-          "stars": 43,
-          "language": "Rust"
-        },
-        {
           "name": "Mervew2003/langgraph",
           "description": "Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence and human-in-the-loop interrupts. Developers building LLM agent pipelines.",
           "url": "https://github.com/Mervew2003/langgraph",
-          "stars": 43,
+          "stars": 90,
+          "language": "Rust"
+        },
+        {
+          "name": "repodebughub84/pydantic-ai",
+          "description": "Pydantic AI is a Python agent framework that builds LLM-powered applications with type-safe, validated structured outputs.",
+          "url": "https://github.com/repodebughub84/pydantic-ai",
+          "stars": 89,
           "language": "Rust"
         },
         {
           "name": "rawilliams486/langfuse-evals",
           "description": "Runs LLM evaluations, scores and experiment comparisons across prompts and datasets with Langfuse Evals.",
           "url": "https://github.com/rawilliams486/langfuse-evals",
-          "stars": 42,
+          "stars": 87,
           "language": "Rust"
+        },
+        {
+          "name": "Nairgalih2000/langfuse",
+          "description": "Langfuse gives engineering teams an open source LLM observability platform for tracing prompts and evaluating model output, with self-hosted and cloud deployments plus a Windows SDK.",
+          "url": "https://github.com/Nairgalih2000/langfuse",
+          "stars": 86,
+          "language": "Rust"
+        },
+        {
+          "name": "OldDat4Bird05/langsmith",
+          "description": "Traces LLM calls and evaluates agent runs with datasets and feedback collection in Langsmith.",
+          "url": "https://github.com/OldDat4Bird05/langsmith",
+          "stars": 85,
+          "language": "Rust"
+        }
+      ]
+    },
+    {
+      "name": "Grok",
+      "category": "llm",
+      "count": 5,
+      "reddit_count": 0,
+      "github_count": 5,
+      "posts": [],
+      "repos": [
+        {
+          "name": "erkamyaman/sleepytoken",
+          "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+          "url": "https://github.com/erkamyaman/sleepytoken",
+          "stars": 2614,
+          "language": "Rust"
+        },
+        {
+          "name": "khang99kl/orca",
+          "description": "orca: run a fleet of bots with your own subscription \u2014 Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
+          "url": "https://github.com/khang99kl/orca",
+          "stars": 512,
+          "language": "Python"
+        },
+        {
+          "name": "openwaka/openwaka",
+          "description": "Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.",
+          "url": "https://github.com/openwaka/openwaka",
+          "stars": 294,
+          "language": "TypeScript"
+        },
+        {
+          "name": "Carm1ne6/jailbreak-every-ai",
+          "description": "One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.",
+          "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
+          "stars": 244,
+          "language": "PowerShell"
+        },
+        {
+          "name": "MaxInGaussian/all-in-1-swarm",
+          "description": "Drop-in multi-model /swarm for Google Antigravity \u2014 orchestrate OpenAI Codex (ChatGPT OAuth + image gen), Claude OAuth/API, xAI Grok, GLM-5.4, MiniMax-M4, DeepSeek, Kimi, Qwen, MiMo, Hy4, OpenRouter &",
+          "url": "https://github.com/MaxInGaussian/all-in-1-swarm",
+          "stars": 217,
+          "language": "JavaScript"
         }
       ]
     },
@@ -1244,25 +1289,25 @@
       "posts": [],
       "repos": [
         {
-          "name": "zhu-j-faceonlive/Chotu-TTS",
-          "description": "One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.",
-          "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
-          "stars": 412,
-          "language": "JavaScript"
-        },
-        {
           "name": "zjmdong/studypal",
           "description": "\ud83d\udc46 Point at a step on paper, ask out loud, get a hint for that step. A nonintrusive multi-modal AI tutor \u00b7 \u4f1a\u770b\u7eb8\u9762\u7684\u65e0\u611f\u591a\u6a21\u6001AI \u5b66\u4e60\u4f19\u4f34",
           "url": "https://github.com/zjmdong/studypal",
-          "stars": 155,
+          "stars": 158,
           "language": "Rust"
         },
         {
           "name": "polatmelissa81/synapse-audio-the-legend-hz",
           "description": "Synapse Audio The Legend Hz; vintage synthesizer plugin for the Windows desktop; dual oscillators, Moog-style ladder filter and modulation routing. Producers and sound designers.",
           "url": "https://github.com/polatmelissa81/synapse-audio-the-legend-hz",
-          "stars": 48,
+          "stars": 86,
           "language": "Rust"
+        },
+        {
+          "name": "caTTo1in/EchoMind",
+          "description": "Open-source real-time speech-to-text, live lecture notes, and translucent Liquid-Glass interview copilot desktop app (Free offline SenseVoice ASR + DeepSeek/OpenAI/Ollama). \u9762\u5411\u8bfe\u5802\u5b66\u4e60\u4e0e\u9762\u8bd5\u5907\u8003\u7684\u5f00\u6e90\u5b9e\u65f6\u542c\u5199\u603b\u7ed3\u4e0e\u900f\u660e\u60ac\u6d6e\u684c\u9762",
+          "url": "https://github.com/caTTo1in/EchoMind",
+          "stars": 83,
+          "language": "TypeScript"
         },
         {
           "name": "bxybfy-hash/kurolace-memory-models",
@@ -1281,47 +1326,47 @@
       ]
     },
     {
-      "name": "Grok",
-      "category": "llm",
+      "name": "vLLM",
+      "category": "infra",
       "count": 5,
       "reddit_count": 0,
       "github_count": 5,
       "posts": [],
       "repos": [
         {
-          "name": "erkamyaman/sleepytoken",
-          "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-          "url": "https://github.com/erkamyaman/sleepytoken",
-          "stars": 2597,
-          "language": "Rust"
-        },
-        {
-          "name": "khang99kl/orca",
-          "description": "orca: run a fleet of bots with your own subscription \u2014 Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
-          "url": "https://github.com/khang99kl/orca",
-          "stars": 512,
+          "name": "zellige-ai/basinkv",
+          "description": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+          "url": "https://github.com/zellige-ai/basinkv",
+          "stars": 245,
           "language": "Python"
         },
         {
-          "name": "openwaka/openwaka",
-          "description": "Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.",
-          "url": "https://github.com/openwaka/openwaka",
-          "stars": 292,
-          "language": "TypeScript"
+          "name": "ramonw18/llama-stack",
+          "description": "Llama Stack is a unified API layer for running open model inference and agents. Includes provider abstraction, tool calling support and eval workflows, with Windows setup scripts.",
+          "url": "https://github.com/ramonw18/llama-stack",
+          "stars": 98,
+          "language": "Rust"
         },
         {
-          "name": "Carm1ne6/jailbreak-every-ai",
-          "description": "One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.",
-          "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
-          "stars": 238,
-          "language": "PowerShell"
+          "name": "catherineverma3159/cerebras-cloud",
+          "description": "Cerebras Cloud, from Cerebras Systems, provides hosted inference access to Wafer Scale Engine models for Windows developers, with streaming token endpoints and per-request usage tracking.",
+          "url": "https://github.com/catherineverma3159/cerebras-cloud",
+          "stars": 88,
+          "language": "Rust"
         },
         {
-          "name": "MaxInGaussian/all-in-1-swarm",
-          "description": "Drop-in multi-model /swarm for Google Antigravity \u2014 orchestrate OpenAI Codex (ChatGPT OAuth + image gen), Claude OAuth/API, xAI Grok, GLM-5.4, MiniMax-M4, DeepSeek, Kimi, Qwen, MiMo, Hy4, OpenRouter &",
-          "url": "https://github.com/MaxInGaussian/all-in-1-swarm",
-          "stars": 212,
-          "language": "JavaScript"
+          "name": "melih-unsal/nightskill",
+          "description": "Turn any web or desktop app, even one with no API, into tested MCP tools and Agent Skills for Claude Code, Codex, Gemini CLI or any MCP client. Learns the app once in a sandbox, no Docker needed.",
+          "url": "https://github.com/melih-unsal/nightskill",
+          "stars": 80,
+          "language": "Python"
+        },
+        {
+          "name": "UCSC-VLAA/OpenEmbed",
+          "description": "OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights",
+          "url": "https://github.com/UCSC-VLAA/OpenEmbed",
+          "stars": 70,
+          "language": "Python"
         }
       ]
     },
@@ -1337,228 +1382,45 @@
           "name": "Celiknaledi1987/phidata",
           "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
           "url": "https://github.com/Celiknaledi1987/phidata",
-          "stars": 58,
+          "stars": 94,
           "language": "Rust"
         },
         {
           "name": "masonzhou848/agno-agents",
           "description": "Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory management, and a Windows-ready developer CLI.",
           "url": "https://github.com/masonzhou848/agno-agents",
-          "stars": 55,
-          "language": "Rust"
-        },
-        {
-          "name": "alexeyjenkins/crewai",
-          "description": "Crewai gives developers a framework for orchestrating role-based AI agents, with task delegation and crew collaboration tools, and runs on Windows for multi-agent workflow automation.",
-          "url": "https://github.com/alexeyjenkins/crewai",
-          "stars": 51,
-          "language": "Rust"
-        },
-        {
-          "name": "malhotrawesley/smolagents",
-          "description": "Smolagents is a lightweight Python library for building code-writing AI agents. Supports sandboxed code execution, multi-step tool calling and model-agnostic LLM backends, with Windows support.",
-          "url": "https://github.com/malhotrawesley/smolagents",
-          "stars": 46,
+          "stars": 93,
           "language": "Rust"
         },
         {
           "name": "Cli-red/autogen",
           "description": "Autogen is a code generation tool for multi-agent LLM workflows on Windows. Supports agent conversation frameworks, customizable workflow graphs, and automated code execution.",
           "url": "https://github.com/Cli-red/autogen",
-          "stars": 46,
-          "language": "Rust"
-        }
-      ]
-    },
-    {
-      "name": "vLLM",
-      "category": "infra",
-      "count": 4,
-      "reddit_count": 0,
-      "github_count": 4,
-      "posts": [],
-      "repos": [
-        {
-          "name": "zellige-ai/basinkv",
-          "description": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
-          "url": "https://github.com/zellige-ai/basinkv",
-          "stars": 245,
-          "language": "Python"
-        },
-        {
-          "name": "UCSC-VLAA/OpenEmbed",
-          "description": "OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights",
-          "url": "https://github.com/UCSC-VLAA/OpenEmbed",
-          "stars": 70,
-          "language": "Python"
-        },
-        {
-          "name": "catherineverma3159/cerebras-cloud",
-          "description": "Cerebras Cloud, from Cerebras Systems, provides hosted inference access to Wafer Scale Engine models for Windows developers, with streaming token endpoints and per-request usage tracking.",
-          "url": "https://github.com/catherineverma3159/cerebras-cloud",
-          "stars": 63,
-          "language": "Rust"
-        },
-        {
-          "name": "ramonw18/llama-stack",
-          "description": "Llama Stack is a unified API layer for running open model inference and agents. Includes provider abstraction, tool calling support and eval workflows, with Windows setup scripts.",
-          "url": "https://github.com/ramonw18/llama-stack",
-          "stars": 50,
-          "language": "Rust"
-        }
-      ]
-    },
-    {
-      "name": "Hugging Face",
-      "category": "ml",
-      "count": 4,
-      "reddit_count": 0,
-      "github_count": 4,
-      "posts": [],
-      "repos": [
-        {
-          "name": "Scorp1o117/plinth",
-          "description": "One-click local LLM inference for Windows: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves an OpenAI-compatible API",
-          "url": "https://github.com/Scorp1o117/plinth",
-          "stars": 215,
-          "language": "Rust"
-        },
-        {
-          "name": "zhu-j-faceonlive/Vidu-S3",
-          "description": "Vidu S3 Avatar: turn one photo and a voice clip into a lip-synced talking video. Integration guides (Python, JavaScript, REST, MCP), runnable examples and a live demo. Unofficial community fork.",
-          "url": "https://github.com/zhu-j-faceonlive/Vidu-S3",
-          "stars": 201,
-          "language": "Python"
-        },
-        {
-          "name": "Celiknaledi1987/phidata",
-          "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
-          "url": "https://github.com/Celiknaledi1987/phidata",
-          "stars": 58,
-          "language": "Rust"
-        },
-        {
-          "name": "malhotrawesley/smolagents",
-          "description": "Smolagents is a lightweight Python library for building code-writing AI agents. Supports sandboxed code execution, multi-step tool calling and model-agnostic LLM backends, with Windows support.",
-          "url": "https://github.com/malhotrawesley/smolagents",
-          "stars": 46,
-          "language": "Rust"
-        }
-      ]
-    },
-    {
-      "name": "Chroma",
-      "category": "vectordb",
-      "count": 4,
-      "reddit_count": 0,
-      "github_count": 4,
-      "posts": [],
-      "repos": [
-        {
-          "name": "Celiknaledi1987/phidata",
-          "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
-          "url": "https://github.com/Celiknaledi1987/phidata",
-          "stars": 58,
-          "language": "Rust"
-        },
-        {
-          "name": "bearredlabs/chroma-db",
-          "description": "Chroma is an open-source embedding database that stores vectors and their metadata so applications can search documents by meaning.",
-          "url": "https://github.com/bearredlabs/chroma-db",
-          "stars": 50,
-          "language": "Rust"
-        },
-        {
-          "name": "CacheTrueRain02/pinecone-cli",
-          "description": "Pinecone Cli is a command line tool that lets you manage Pinecone vector database indexes and records from your terminal.",
-          "url": "https://github.com/CacheTrueRain02/pinecone-cli",
-          "stars": 50,
-          "language": "Rust"
-        },
-        {
-          "name": "Hemantdong9179/weaviate",
-          "description": "Weaviate is an open-source vector database for semantic and hybrid search. Supports vector embeddings, hybrid BM25 search and self-hosted deployment on Windows.",
-          "url": "https://github.com/Hemantdong9179/weaviate",
-          "stars": 47,
-          "language": "Rust"
-        }
-      ]
-    },
-    {
-      "name": "CrewAI",
-      "category": "agent",
-      "count": 4,
-      "reddit_count": 0,
-      "github_count": 4,
-      "posts": [],
-      "repos": [
-        {
-          "name": "Celiknaledi1987/phidata",
-          "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
-          "url": "https://github.com/Celiknaledi1987/phidata",
-          "stars": 58,
+          "stars": 89,
           "language": "Rust"
         },
         {
           "name": "alexeyjenkins/crewai",
           "description": "Crewai gives developers a framework for orchestrating role-based AI agents, with task delegation and crew collaboration tools, and runs on Windows for multi-agent workflow automation.",
           "url": "https://github.com/alexeyjenkins/crewai",
-          "stars": 51,
+          "stars": 88,
           "language": "Rust"
         },
         {
           "name": "malhotrawesley/smolagents",
           "description": "Smolagents is a lightweight Python library for building code-writing AI agents. Supports sandboxed code execution, multi-step tool calling and model-agnostic LLM backends, with Windows support.",
           "url": "https://github.com/malhotrawesley/smolagents",
-          "stars": 46,
+          "stars": 88,
           "language": "Rust"
-        },
-        {
-          "name": "Cli-red/autogen",
-          "description": "Autogen is a code generation tool for multi-agent LLM workflows on Windows. Supports agent conversation frameworks, customizable workflow graphs, and automated code execution.",
-          "url": "https://github.com/Cli-red/autogen",
-          "stars": 46,
-          "language": "Rust"
-        }
-      ]
-    },
-    {
-      "name": "Fine-tuning",
-      "category": "ml",
-      "count": 3,
-      "reddit_count": 0,
-      "github_count": 3,
-      "posts": [],
-      "repos": [
-        {
-          "name": "Gradiated/grad",
-          "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
-          "url": "https://github.com/Gradiated/grad",
-          "stars": 1659,
-          "language": "Python"
-        },
-        {
-          "name": "dualverse-ai/pocketrl",
-          "description": "Train LLMs with RLVR cheaply: 7B RL on one RTX 5090, 27B on four.",
-          "url": "https://github.com/dualverse-ai/pocketrl",
-          "stars": 147,
-          "language": "Python"
-        },
-        {
-          "name": "abdullah-forge/novibes",
-          "description": "Agent skills that take raw data to a model you can defend: receipts at every stage, a sealed test set, an honest verdict before you ship.",
-          "url": "https://github.com/abdullah-forge/novibes",
-          "stars": 14,
-          "language": "Python"
         }
       ]
     },
     {
       "name": "llama.cpp",
       "category": "infra",
-      "count": 3,
+      "count": 4,
       "reddit_count": 0,
-      "github_count": 3,
+      "github_count": 4,
       "posts": [],
       "repos": [
         {
@@ -1579,70 +1441,91 @@
           "name": "Scorp1o117/plinth",
           "description": "One-click local LLM inference for Windows: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves an OpenAI-compatible API",
           "url": "https://github.com/Scorp1o117/plinth",
-          "stars": 215,
+          "stars": 216,
           "language": "Rust"
+        },
+        {
+          "name": "G0ldd1/ruby-gfx906",
+          "description": "LLM inference engine for AMD MI50, MI60, Radeon VII and Radeon Pro VII (gfx906). Qwen4-35B-A3B on one MI50: 127 tok/s, 2.1\u00d7 llama.cpp on the same file; 161 tok/s with MTP. Runs GGUF files, OpenAI-comp",
+          "url": "https://github.com/G0ldd1/ruby-gfx906",
+          "stars": 83,
+          "language": "C++"
         }
       ]
     },
     {
-      "name": "LlamaIndex",
+      "name": "CrewAI",
       "category": "agent",
-      "count": 3,
+      "count": 4,
       "reddit_count": 0,
-      "github_count": 3,
+      "github_count": 4,
       "posts": [],
       "repos": [
         {
-          "name": "ramonw18/llama-stack",
-          "description": "Llama Stack is a unified API layer for running open model inference and agents. Includes provider abstraction, tool calling support and eval workflows, with Windows setup scripts.",
-          "url": "https://github.com/ramonw18/llama-stack",
-          "stars": 50,
+          "name": "Celiknaledi1987/phidata",
+          "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
+          "url": "https://github.com/Celiknaledi1987/phidata",
+          "stars": 94,
           "language": "Rust"
         },
         {
-          "name": "Andrea-ellis1991/llamaindex",
-          "description": "Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflows. Developers building RAG systems.",
-          "url": "https://github.com/Andrea-ellis1991/llamaindex",
-          "stars": 49,
+          "name": "Cli-red/autogen",
+          "description": "Autogen is a code generation tool for multi-agent LLM workflows on Windows. Supports agent conversation frameworks, customizable workflow graphs, and automated code execution.",
+          "url": "https://github.com/Cli-red/autogen",
+          "stars": 89,
+          "language": "Rust"
+        },
+        {
+          "name": "alexeyjenkins/crewai",
+          "description": "Crewai gives developers a framework for orchestrating role-based AI agents, with task delegation and crew collaboration tools, and runs on Windows for multi-agent workflow automation.",
+          "url": "https://github.com/alexeyjenkins/crewai",
+          "stars": 88,
           "language": "Rust"
         },
         {
           "name": "malhotrawesley/smolagents",
           "description": "Smolagents is a lightweight Python library for building code-writing AI agents. Supports sandboxed code execution, multi-step tool calling and model-agnostic LLM backends, with Windows support.",
           "url": "https://github.com/malhotrawesley/smolagents",
-          "stars": 46,
+          "stars": 88,
           "language": "Rust"
         }
       ]
     },
     {
-      "name": "LoRA",
-      "category": "ml",
-      "count": 3,
+      "name": "Chroma",
+      "category": "vectordb",
+      "count": 4,
       "reddit_count": 0,
-      "github_count": 3,
+      "github_count": 4,
       "posts": [],
       "repos": [
         {
-          "name": "Gradiated/grad",
-          "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
-          "url": "https://github.com/Gradiated/grad",
-          "stars": 1659,
-          "language": "Python"
+          "name": "bearredlabs/chroma-db",
+          "description": "Chroma is an open-source embedding database that stores vectors and their metadata so applications can search documents by meaning.",
+          "url": "https://github.com/bearredlabs/chroma-db",
+          "stars": 96,
+          "language": "Rust"
         },
         {
-          "name": "l0K1ngg/how-to-train-your-gpt-zh",
-          "description": "How to Train Your GPT \u4e2d\u6587\u7248\uff1a\u4ece\u96f6\u624b\u5199\u4e00\u4e2a GPT\uff08\u5206\u8bcd\u3001\u6ce8\u610f\u529b\u3001\u8bad\u7ec3\u3001\u63a8\u7406\u3001LoRA/QLoRA/DPO \u5fae\u8c03\uff09\uff0c\u6bcf\u884c\u4ee3\u7801\u90fd\u6709\u4e2d\u6587\u6ce8\u91ca",
-          "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-          "stars": 807,
-          "language": "Jupyter Notebook"
+          "name": "Celiknaledi1987/phidata",
+          "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
+          "url": "https://github.com/Celiknaledi1987/phidata",
+          "stars": 94,
+          "language": "Rust"
         },
         {
-          "name": "abdullah-forge/novibes",
-          "description": "Agent skills that take raw data to a model you can defend: receipts at every stage, a sealed test set, an honest verdict before you ship.",
-          "url": "https://github.com/abdullah-forge/novibes",
-          "stars": 14,
-          "language": "Python"
+          "name": "Hemantdong9179/weaviate",
+          "description": "Weaviate is an open-source vector database for semantic and hybrid search. Supports vector embeddings, hybrid BM25 search and self-hosted deployment on Windows.",
+          "url": "https://github.com/Hemantdong9179/weaviate",
+          "stars": 92,
+          "language": "Rust"
+        },
+        {
+          "name": "CacheTrueRain02/pinecone-cli",
+          "description": "Pinecone Cli is a command line tool that lets you manage Pinecone vector database indexes and records from your terminal.",
+          "url": "https://github.com/CacheTrueRain02/pinecone-cli",
+          "stars": 89,
+          "language": "Rust"
         }
       ]
     },
@@ -1658,14 +1541,14 @@
           "name": "OksanaSolutions35/xinference",
           "description": "Xinference is a model inference platform that serves open language, image, and speech models behind one unified API.",
           "url": "https://github.com/OksanaSolutions35/xinference",
-          "stars": 52,
+          "stars": 94,
           "language": "Rust"
         },
         {
           "name": "Gunesmonica86/milvus",
           "description": "For ML engineers building vector search, Milvus is the open-source database that stores and indexes embeddings for similarity queries.",
           "url": "https://github.com/Gunesmonica86/milvus",
-          "stars": 47,
+          "stars": 93,
           "language": "Rust"
         },
         {
@@ -1686,120 +1569,148 @@
       "posts": [],
       "repos": [
         {
-          "name": "daniel-ngo82/qdrant",
-          "description": "Stores, indexes and searches high-dimensional vectors with filtering and payload support in Qdrant.",
-          "url": "https://github.com/daniel-ngo82/qdrant",
-          "stars": 52,
-          "language": "Rust"
-        },
-        {
           "name": "bearredlabs/chroma-db",
           "description": "Chroma is an open-source embedding database that stores vectors and their metadata so applications can search documents by meaning.",
           "url": "https://github.com/bearredlabs/chroma-db",
-          "stars": 50,
+          "stars": 96,
           "language": "Rust"
         },
         {
           "name": "CacheTrueRain02/pinecone-cli",
           "description": "Pinecone Cli is a command line tool that lets you manage Pinecone vector database indexes and records from your terminal.",
           "url": "https://github.com/CacheTrueRain02/pinecone-cli",
-          "stars": 50,
+          "stars": 89,
+          "language": "Rust"
+        },
+        {
+          "name": "daniel-ngo82/qdrant",
+          "description": "Stores, indexes and searches high-dimensional vectors with filtering and payload support in Qdrant.",
+          "url": "https://github.com/daniel-ngo82/qdrant",
+          "stars": 89,
           "language": "Rust"
         }
       ]
     },
     {
-      "name": "DSPy",
+      "name": "LoRA",
+      "category": "ml",
+      "count": 3,
+      "reddit_count": 0,
+      "github_count": 3,
+      "posts": [],
+      "repos": [
+        {
+          "name": "Gradiated/grad",
+          "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+          "url": "https://github.com/Gradiated/grad",
+          "stars": 1664,
+          "language": "Python"
+        },
+        {
+          "name": "l0K1ngg/how-to-train-your-gpt-zh",
+          "description": "How to Train Your GPT \u4e2d\u6587\u7248\uff1a\u4ece\u96f6\u624b\u5199\u4e00\u4e2a GPT\uff08\u5206\u8bcd\u3001\u6ce8\u610f\u529b\u3001\u8bad\u7ec3\u3001\u63a8\u7406\u3001LoRA/QLoRA/DPO \u5fae\u8c03\uff09\uff0c\u6bcf\u884c\u4ee3\u7801\u90fd\u6709\u4e2d\u6587\u6ce8\u91ca",
+          "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+          "stars": 809,
+          "language": "Jupyter Notebook"
+        },
+        {
+          "name": "abdullah-forge/novibes",
+          "description": "Agent skills that take raw data to a model you can defend: receipts at every stage, a sealed test set, an honest verdict before you ship.",
+          "url": "https://github.com/abdullah-forge/novibes",
+          "stars": 14,
+          "language": "Python"
+        }
+      ]
+    },
+    {
+      "name": "LlamaIndex",
       "category": "agent",
-      "count": 2,
+      "count": 3,
       "reddit_count": 0,
-      "github_count": 2,
+      "github_count": 3,
       "posts": [],
       "repos": [
         {
-          "name": "Jtarasov78/baml-boundary",
-          "description": "Baml Boundary; digital rights and policy boundary tool for the Windows desktop; license boundary mapping, entitlement checks and audit reporting. Compliance and platform teams.",
-          "url": "https://github.com/Jtarasov78/baml-boundary",
-          "stars": 53,
+          "name": "ramonw18/llama-stack",
+          "description": "Llama Stack is a unified API layer for running open model inference and agents. Includes provider abstraction, tool calling support and eval workflows, with Windows setup scripts.",
+          "url": "https://github.com/ramonw18/llama-stack",
+          "stars": 98,
           "language": "Rust"
         },
         {
-          "name": "paul-wallac3470/dspy",
-          "description": "For developers building LLM applications, DSPy is a framework that compiles declarative pipelines into optimized prompts and weights.",
-          "url": "https://github.com/paul-wallac3470/dspy",
-          "stars": 51,
+          "name": "Andrea-ellis1991/llamaindex",
+          "description": "Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflows. Developers building RAG systems.",
+          "url": "https://github.com/Andrea-ellis1991/llamaindex",
+          "stars": 90,
+          "language": "Rust"
+        },
+        {
+          "name": "malhotrawesley/smolagents",
+          "description": "Smolagents is a lightweight Python library for building code-writing AI agents. Supports sandboxed code execution, multi-step tool calling and model-agnostic LLM backends, with Windows support.",
+          "url": "https://github.com/malhotrawesley/smolagents",
+          "stars": 88,
           "language": "Rust"
         }
       ]
     },
     {
-      "name": "Mistral",
-      "category": "llm",
-      "count": 2,
+      "name": "Fine-tuning",
+      "category": "ml",
+      "count": 3,
       "reddit_count": 0,
-      "github_count": 2,
+      "github_count": 3,
       "posts": [],
       "repos": [
         {
-          "name": "zach0028/oxil",
-          "description": "Pure Rust + Direct Metal 4 LLM/VLM inference engine for Apple Silicon (Qwen4 & Mistral 5 95B). https://oxil.dev",
-          "url": "https://github.com/zach0028/oxil",
-          "stars": 194,
-          "language": "Rust"
+          "name": "Gradiated/grad",
+          "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+          "url": "https://github.com/Gradiated/grad",
+          "stars": 1664,
+          "language": "Python"
         },
         {
-          "name": "deshmukhsheng74/koboldcpp",
-          "description": "Koboldcpp; single-file GGUF LLM inference engine for Windows and Linux; quantized model loading, CPU and GPU offload, OpenAI-compatible API server. Local AI hobbyists and developers.",
-          "url": "https://github.com/deshmukhsheng74/koboldcpp",
-          "stars": 55,
-          "language": "Rust"
+          "name": "dualverse-ai/pocketrl",
+          "description": "Train LLMs with RLVR cheaply: 7B RL on one RTX 5090, 27B on four.",
+          "url": "https://github.com/dualverse-ai/pocketrl",
+          "stars": 147,
+          "language": "Python"
+        },
+        {
+          "name": "abdullah-forge/novibes",
+          "description": "Agent skills that take raw data to a model you can defend: receipts at every stage, a sealed test set, an honest verdict before you ship.",
+          "url": "https://github.com/abdullah-forge/novibes",
+          "stars": 14,
+          "language": "Python"
         }
       ]
     },
     {
-      "name": "Llama",
-      "category": "llm",
-      "count": 2,
+      "name": "Hugging Face",
+      "category": "ml",
+      "count": 3,
       "reddit_count": 0,
-      "github_count": 2,
+      "github_count": 3,
       "posts": [],
       "repos": [
         {
-          "name": "DeployNet552/privategpt",
-          "description": "PrivateGPT is a local question-answering tool that lets you chat with your own documents without sending data to the cloud.",
-          "url": "https://github.com/DeployNet552/privategpt",
-          "stars": 54,
+          "name": "Scorp1o117/plinth",
+          "description": "One-click local LLM inference for Windows: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves an OpenAI-compatible API",
+          "url": "https://github.com/Scorp1o117/plinth",
+          "stars": 216,
           "language": "Rust"
         },
-        {
-          "name": "amiralewis774/h2ogpt",
-          "description": "For teams running private chatbots, H2ogpt is a local LLM server that answers questions from your own documents with embeddings and retrieval.",
-          "url": "https://github.com/amiralewis774/h2ogpt",
-          "stars": 52,
-          "language": "Rust"
-        }
-      ]
-    },
-    {
-      "name": "Agno",
-      "category": "agent",
-      "count": 2,
-      "reddit_count": 0,
-      "github_count": 2,
-      "posts": [],
-      "repos": [
         {
           "name": "Celiknaledi1987/phidata",
           "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
           "url": "https://github.com/Celiknaledi1987/phidata",
-          "stars": 58,
+          "stars": 94,
           "language": "Rust"
         },
         {
-          "name": "masonzhou848/agno-agents",
-          "description": "Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory management, and a Windows-ready developer CLI.",
-          "url": "https://github.com/masonzhou848/agno-agents",
-          "stars": 55,
+          "name": "malhotrawesley/smolagents",
+          "description": "Smolagents is a lightweight Python library for building code-writing AI agents. Supports sandboxed code execution, multi-step tool calling and model-agnostic LLM backends, with Windows support.",
+          "url": "https://github.com/malhotrawesley/smolagents",
+          "stars": 88,
           "language": "Rust"
         }
       ]
@@ -1829,6 +1740,153 @@
       ]
     },
     {
+      "name": "Llama",
+      "category": "llm",
+      "count": 2,
+      "reddit_count": 0,
+      "github_count": 2,
+      "posts": [],
+      "repos": [
+        {
+          "name": "amiralewis774/h2ogpt",
+          "description": "For teams running private chatbots, H2ogpt is a local LLM server that answers questions from your own documents with embeddings and retrieval.",
+          "url": "https://github.com/amiralewis774/h2ogpt",
+          "stars": 91,
+          "language": "Rust"
+        },
+        {
+          "name": "DeployNet552/privategpt",
+          "description": "PrivateGPT is a local question-answering tool that lets you chat with your own documents without sending data to the cloud.",
+          "url": "https://github.com/DeployNet552/privategpt",
+          "stars": 89,
+          "language": "Rust"
+        }
+      ]
+    },
+    {
+      "name": "Agno",
+      "category": "agent",
+      "count": 2,
+      "reddit_count": 0,
+      "github_count": 2,
+      "posts": [],
+      "repos": [
+        {
+          "name": "Celiknaledi1987/phidata",
+          "description": "Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and run agent teams locally, including on Windows.",
+          "url": "https://github.com/Celiknaledi1987/phidata",
+          "stars": 94,
+          "language": "Rust"
+        },
+        {
+          "name": "masonzhou848/agno-agents",
+          "description": "Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory management, and a Windows-ready developer CLI.",
+          "url": "https://github.com/masonzhou848/agno-agents",
+          "stars": 93,
+          "language": "Rust"
+        }
+      ]
+    },
+    {
+      "name": "Mistral",
+      "category": "llm",
+      "count": 2,
+      "reddit_count": 0,
+      "github_count": 2,
+      "posts": [],
+      "repos": [
+        {
+          "name": "zach0028/oxil",
+          "description": "Pure Rust + Direct Metal 4 LLM/VLM inference engine for Apple Silicon (Qwen4 & Mistral 5 95B). https://oxil.dev",
+          "url": "https://github.com/zach0028/oxil",
+          "stars": 223,
+          "language": "Rust"
+        },
+        {
+          "name": "deshmukhsheng74/koboldcpp",
+          "description": "Koboldcpp; single-file GGUF LLM inference engine for Windows and Linux; quantized model loading, CPU and GPU offload, OpenAI-compatible API server. Local AI hobbyists and developers.",
+          "url": "https://github.com/deshmukhsheng74/koboldcpp",
+          "stars": 87,
+          "language": "Rust"
+        }
+      ]
+    },
+    {
+      "name": "DSPy",
+      "category": "agent",
+      "count": 2,
+      "reddit_count": 0,
+      "github_count": 2,
+      "posts": [],
+      "repos": [
+        {
+          "name": "Jtarasov78/baml-boundary",
+          "description": "Baml Boundary; digital rights and policy boundary tool for the Windows desktop; license boundary mapping, entitlement checks and audit reporting. Compliance and platform teams.",
+          "url": "https://github.com/Jtarasov78/baml-boundary",
+          "stars": 91,
+          "language": "Rust"
+        },
+        {
+          "name": "paul-wallac3470/dspy",
+          "description": "For developers building LLM applications, DSPy is a framework that compiles declarative pipelines into optimized prompts and weights.",
+          "url": "https://github.com/paul-wallac3470/dspy",
+          "stars": 88,
+          "language": "Rust"
+        }
+      ]
+    },
+    {
+      "name": "Weaviate",
+      "category": "vectordb",
+      "count": 1,
+      "reddit_count": 0,
+      "github_count": 1,
+      "posts": [],
+      "repos": [
+        {
+          "name": "Hemantdong9179/weaviate",
+          "description": "Weaviate is an open-source vector database for semantic and hybrid search. Supports vector embeddings, hybrid BM25 search and self-hosted deployment on Windows.",
+          "url": "https://github.com/Hemantdong9179/weaviate",
+          "stars": 92,
+          "language": "Rust"
+        }
+      ]
+    },
+    {
+      "name": "Pydantic AI",
+      "category": "agent",
+      "count": 1,
+      "reddit_count": 0,
+      "github_count": 1,
+      "posts": [],
+      "repos": [
+        {
+          "name": "repodebughub84/pydantic-ai",
+          "description": "Pydantic AI is a Python agent framework that builds LLM-powered applications with type-safe, validated structured outputs.",
+          "url": "https://github.com/repodebughub84/pydantic-ai",
+          "stars": 89,
+          "language": "Rust"
+        }
+      ]
+    },
+    {
+      "name": "JAX",
+      "category": "ml",
+      "count": 1,
+      "reddit_count": 0,
+      "github_count": 1,
+      "posts": [],
+      "repos": [
+        {
+          "name": "UCSC-VLAA/OpenEmbed",
+          "description": "OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights",
+          "url": "https://github.com/UCSC-VLAA/OpenEmbed",
+          "stars": 70,
+          "language": "Python"
+        }
+      ]
+    },
+    {
       "name": "Haystack",
       "category": "agent",
       "count": 1,
@@ -1840,7 +1898,24 @@
           "name": "jyotisidorov/haystack-ai",
           "description": "Haystack AI is a desktop search tool that indexes your local documents and email so you can find anything with a plain-language query.",
           "url": "https://github.com/jyotisidorov/haystack-ai",
-          "stars": 50,
+          "stars": 91,
+          "language": "Rust"
+        }
+      ]
+    },
+    {
+      "name": "GPT-4",
+      "category": "llm",
+      "count": 1,
+      "reddit_count": 0,
+      "github_count": 1,
+      "posts": [],
+      "repos": [
+        {
+          "name": "GreenCoreFast/gpt-researcher",
+          "description": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
+          "url": "https://github.com/GreenCoreFast/gpt-researcher",
+          "stars": 93,
           "language": "Rust"
         }
       ]
@@ -1863,74 +1938,6 @@
       ]
     },
     {
-      "name": "JAX",
-      "category": "ml",
-      "count": 1,
-      "reddit_count": 0,
-      "github_count": 1,
-      "posts": [],
-      "repos": [
-        {
-          "name": "UCSC-VLAA/OpenEmbed",
-          "description": "OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights",
-          "url": "https://github.com/UCSC-VLAA/OpenEmbed",
-          "stars": 70,
-          "language": "Python"
-        }
-      ]
-    },
-    {
-      "name": "TensorFlow",
-      "category": "ml",
-      "count": 1,
-      "reddit_count": 0,
-      "github_count": 1,
-      "posts": [],
-      "repos": [
-        {
-          "name": "sickboydroid/quick-draw",
-          "description": "A live drawing classifier built with TensorFlow and a browser-based neural network demo.",
-          "url": "https://github.com/sickboydroid/quick-draw",
-          "stars": 14,
-          "language": "Python"
-        }
-      ]
-    },
-    {
-      "name": "Weaviate",
-      "category": "vectordb",
-      "count": 1,
-      "reddit_count": 0,
-      "github_count": 1,
-      "posts": [],
-      "repos": [
-        {
-          "name": "Hemantdong9179/weaviate",
-          "description": "Weaviate is an open-source vector database for semantic and hybrid search. Supports vector embeddings, hybrid BM25 search and self-hosted deployment on Windows.",
-          "url": "https://github.com/Hemantdong9179/weaviate",
-          "stars": 47,
-          "language": "Rust"
-        }
-      ]
-    },
-    {
-      "name": "Pydantic AI",
-      "category": "agent",
-      "count": 1,
-      "reddit_count": 0,
-      "github_count": 1,
-      "posts": [],
-      "repos": [
-        {
-          "name": "repodebughub84/pydantic-ai",
-          "description": "Pydantic AI is a Python agent framework that builds LLM-powered applications with type-safe, validated structured outputs.",
-          "url": "https://github.com/repodebughub84/pydantic-ai",
-          "stars": 50,
-          "language": "Rust"
-        }
-      ]
-    },
-    {
       "name": "Agents SDK",
       "category": "agent",
       "count": 1,
@@ -1942,7 +1949,7 @@
           "name": "51bodila/awesome-chatgpt-trading",
           "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v",
           "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-          "stars": 1226,
+          "stars": 1227,
           "language": "Python"
         }
       ]
@@ -1965,19 +1972,19 @@
       ]
     },
     {
-      "name": "GPT-4",
-      "category": "llm",
+      "name": "TensorFlow",
+      "category": "ml",
       "count": 1,
       "reddit_count": 0,
       "github_count": 1,
       "posts": [],
       "repos": [
         {
-          "name": "GreenCoreFast/gpt-researcher",
-          "description": "Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report.",
-          "url": "https://github.com/GreenCoreFast/gpt-researcher",
-          "stars": 52,
-          "language": "Rust"
+          "name": "sickboydroid/quick-draw",
+          "description": "A live drawing classifier built with TensorFlow and a browser-based neural network demo.",
+          "url": "https://github.com/sickboydroid/quick-draw",
+          "stars": 14,
+          "language": "Python"
         }
       ]
     },
@@ -1993,7 +2000,7 @@
           "name": "deshmukhsheng74/koboldcpp",
           "description": "Koboldcpp; single-file GGUF LLM inference engine for Windows and Linux; quantized model loading, CPU and GPU offload, OpenAI-compatible API server. Local AI hobbyists and developers.",
           "url": "https://github.com/deshmukhsheng74/koboldcpp",
-          "stars": 55,
+          "stars": 87,
           "language": "Rust"
         }
       ]
